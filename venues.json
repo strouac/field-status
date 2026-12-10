@@ -219,7 +219,9 @@
   "address": "3800 S Belt Line Rd, Grand Prairie, TX",
   "city": "Grand Prairie",
   "headline": "City of Grand Prairie",
-  "leagues": [],
+  "leagues": [
+   "DPL"
+  ],
   "name": "Mountain Creek Soccer Complex",
   "primary": {
    "label": "City of Grand Prairie",
