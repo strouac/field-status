@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matchday Field Status</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: premium sports-tech app; calm, exact, confident; a parent reads it in two seconds.
+   IDEA: a match-centre status screen: one verdict sentence, a live proportion bar, weather and lightning beside it, then crisp venue tiles.
+   PICTURE: the verdict plus a segmented status bar across a deep pitch-green hero, club crests in the top bar, a weather panel tucked under it.
+   COLOUR and TYPE: pitch-black green hero, paper-white body by day and near-black by night; status green, red and amber are the only accents. Archivo Expanded for display, Inter for text.
+   LAYOUT: top bar, hero verdict and bar, weather and storm panel, segmented filter, two-column tiles, hotline cards. One column under 760px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6f3,#070b09);--bg2:light-dark(#ffffff,#0e1512);--line:light-dark(#e3e8e2,#1c2621);--line2:light-dark(#d3dbd2,#2a3730);
+--ink:light-dark(#0b120e,#eef3ef);--mute:light-dark(#5b6b61,#8fa197);--soft:light-dark(#eef2ed,#131c17);
+--open:light-dark(#0f9f4f,#2fd27a);--closed:light-dark(#dc2f2f,#ff5a52);--part:light-dark(#b87700,#ffb224);--unk:light-dark(#8a978f,#5f6f66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.disp{font-family:Archivo,Inter,sans-serif;font-stretch:118%;letter-spacing:-.01em}
+.hero{background:radial-gradient(120% 140% at 85% -10%,#1d4d33 0%,#0f2419 38%,#0b120e 70%);color:#f2f7f3;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 80px,transparent 80px 160px);pointer-events:none}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.brand i{width:28px;height:28px;border-radius:8px;background:linear-gradient(145deg,#2fd27a,#0f9f4f);display:grid;place-items:center}
+.crests{display:flex;gap:8px}
+.crests img{width:46px;height:46px;object-fit:contain;background:#fff;border-radius:12px;padding:5px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.heroin{position:relative;z-index:1;padding:clamp(24px,5vw,52px) 0 clamp(26px,4vw,40px)}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#b9cbbf;margin-bottom:14px}
+.pulse{width:9px;height:9px;border-radius:50%;background:#2fd27a}
+.pulse.bad{background:#ffb224}
+h1{font-weight:800;font-size:clamp(32px,5.4vw,54px);line-height:1.04;margin:0 0 10px;max-width:18ch;text-wrap:balance}
+.lede{color:#c5d4ca;font-size:17px;max-width:62ch;margin:0 0 24px}
+.meter{display:flex;height:14px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.08);gap:3px}
+.meter span{height:100%;border-radius:99px;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:14px;color:#c5d4ca}
+.legend b{font:800 22px/1 Archivo,sans-serif;font-stretch:118%;color:#fff;margin-right:6px}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:2px}
+/* weather */
+.wx{margin-top:-1px;padding-top:22px}
+.storm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start;border-radius:18px;padding:16px 18px;margin-bottom:14px;background:color-mix(in srgb,var(--c) 12%,var(--bg2));border:1px solid color-mix(in srgb,var(--c) 40%,var(--line));--c:var(--part)}
+.storm.severe{--c:var(--closed)}
+.storm svg{color:var(--c);grid-row:1/3;margin-top:2px}
+.storm b{font:750 18px/1.25 Archivo,sans-serif;font-stretch:110%}
+.storm p{margin:0;font-size:15px;color:var(--ink)}
+.storm .acts{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.wxg{display:grid;gap:12px;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr))}
+.tile{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.tile small{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.tile .t{font:800 34px/1.1 Archivo,sans-serif;font-stretch:115%;margin:4px 0 2px}
+.tile .d{font-size:14px}
+.tile .pop{font-size:13px;color:var(--mute);margin-top:4px}
+.tile .pop.wet{color:var(--part);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:7px;font:600 14px Inter,sans-serif;color:var(--ink);text-decoration:none;background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:0 13px;min-height:42px;white-space:nowrap}
+.btn:hover{background:var(--soft)}
+.wxlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.wxlinks span{font-size:13px;color:var(--mute);margin-left:4px}
+@media(max-width:860px){.wxg{grid-template-columns:repeat(3,minmax(0,1fr))}.wxg .now{grid-column:1/-1}}
+@media(max-width:420px){.tile{padding:12px}.tile .t{font-size:26px}}
+/* controls */
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:28px 6px}
+.seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:4px}
+.seg button{font:600 15px Inter,sans-serif;color:var(--mute);background:none;border:0;border-radius:10px;min-height:40px;padding:0 16px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bg2);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line)}
+.search{position:relative;flex:1 1 220px;max-width:320px}
+.search svg{position:absolute;left:14px;top:50%;translate:0 -50%;color:var(--mute)}
+#q{width:100%;font:16px Inter,sans-serif;min-height:48px;padding:0 14px 0 42px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
+button:focus-visible,#q:focus-visible,a:focus-visible{outline:2px solid var(--open);outline-offset:2px}
+.meta{font-size:14px;color:var(--mute);margin:8px 0 16px}
+/* venue tiles */
+.grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);padding-bottom:40px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.v{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px}
+.v:hover{border-color:var(--line2)}
+.vh{display:flex;gap:12px;align-items:flex-start}
+.badge{flex:none;display:inline-flex;align-items:center;gap:7px;font:700 13px Inter,sans-serif;letter-spacing:.02em;padding:6px 11px;border-radius:99px;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.s-open{--c:var(--open)}.s-closed{--c:var(--closed)}.s-partial{--c:var(--part)}.s-unknown{--c:var(--unk)}
+.v.s-closed{border-color:color-mix(in srgb,var(--closed) 45%,var(--line))}
+.nm{flex:1}
+h2{font:750 20px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0}
+.city{font-size:14px;color:var(--mute);margin-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tags span{font-size:12px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:2px 9px}
+.star{flex:none;width:44px;height:44px;margin:-8px -8px 0 0;border:0;background:none;border-radius:12px;cursor:pointer;color:var(--mute);display:grid;place-items:center}
+.star[aria-pressed=true]{color:var(--part)}
+.star:hover{background:var(--soft)}
+.note{margin:12px 0 0;font-size:15px;background:var(--soft);border-radius:12px;padding:10px 12px}
+.src{list-style:none;margin:14px 0 0;padding:0}
+.src li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.src .lab{font-weight:600}.src .lab a{text-decoration:none}.src .lab a:hover{text-decoration:underline}
+.src .st{color:var(--mute);grid-column:1}
+.src time{grid-row:1/3;grid-column:2;align-self:center;color:var(--mute);white-space:nowrap;font-size:13px}
+.src time.stale{color:var(--part)}
+.foot{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:12px;font-size:14px;color:var(--mute)}
+.empty{grid-column:1/-1;background:var(--bg2);border:1px dashed var(--line2);border-radius:20px;padding:36px;text-align:center;color:var(--mute)}
+.info{border-top:1px solid var(--line);padding-block:34px 48px}
+.info h3{font:750 22px/1.2 Archivo,sans-serif;font-stretch:112%;margin:0 0 6px}
+.info>p{color:var(--mute);max-width:70ch;margin:0 0 20px}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px}
+.card b{display:block;font-size:15px;margin-bottom:2px}
+.card .tel{font:700 17px Inter,sans-serif;white-space:nowrap;display:block;margin:4px 0}
+.fine{font-size:13px;color:var(--mute);margin-top:24px}
+@media(max-width:600px){.crests img{width:38px;height:38px}.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:p 2s infinite}@keyframes p{0%{box-shadow:0 0 0 0 rgba(47,210,122,.55)}70%,100%{box-shadow:0 0 0 10px rgba(47,210,122,0)}}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<div class="top">
+<div class="brand"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z" fill="#fff" stroke="none"/></svg></i>Matchday Field Status</div>
+<div class="crests" aria-label="Our teams"><img src="logos/albion.png" alt="Albion SC Dallas"><img src="logos/texans.png" alt="Dallas Texans Soccer Club"></div>
+</div>
+<div class="heroin">
+<div class="live"><span class="pulse" id="pulse"></span><span id="live">Loading statuses…</span></div>
+<h1 class="disp" id="verdict">Checking your fields…</h1>
+<p class="lede" id="lede">Live status from the league and city rainout lines for every North Texas venue our teams play at.</p>
+<div class="meter" id="meter" role="img" aria-label="Status of your fields"></div>
+<div class="legend" id="legend"></div>
+</div>
+</div>
+</header>
+<main class="wrap">
+<section class="wx" aria-label="Weather">
+<div id="storm"></div>
+<div class="wxg" id="wxg"></div>
+<div class="wxlinks">
+<a class="btn" href="https://radar.weather.gov/station/KFWS/standard"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></svg>Live radar</a>
+<a class="btn" href="https://www.lightningmaps.org/#m=oss;t=3;s=0;o=0;b=;ts=0;y=32.85;x=-96.85;z=9;d=2;dl=2;dc=0;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Lightning strikes map</a>
+<a class="btn" href="https://forecast.weather.gov/MapClick.php?lat=32.85&amp;lon=-96.85">Full forecast</a>
+<a class="btn" href="https://alerts.weather.gov/search?area=TX">Weather alerts</a>
+<span id="wxasof"></span>
+</div>
+</section>
+<div class="bar">
+<div class="seg" role="group" aria-label="Show">
+<button data-f="mine" aria-pressed="true">My fields</button>
+<button data-f="all" aria-pressed="false">All venues</button>
+<button data-f="dpl" aria-pressed="false">DPL</button>
+<button data-f="closed" aria-pressed="false">Closed</button>
+</div>
+<label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search venue or city" aria-label="Search venues"></label>
+</div>
+<p class="meta" id="meta"></p>
+<div class="grid" id="list"></div>
+<section class="info">
+<h3>How to read this</h3>
+<p>Texas Club Soccer runs ECNL RL NTX and Pre-ECNL NTX. It posts cancellations by 2:00 PM on weekdays, 7:00 AM on Saturdays and 8:00 AM on Sundays, and <strong>if it posts nothing new, fields are open</strong>. City lines cover city-reserved play and can differ from the league. Lightning delays are called at the field, so a venue can be open and still paused. Your coach or team app always has the final say.</p>
+<div class="cards">
+<div class="card"><b>League hotline</b><span class="tel">(469) 200-6287</span>Press 3 for fields · <a href="https://statusfy.com/9723888556">Texas Club Soccer status</a></div>
+<div class="card"><b>City of Dallas</b><span class="tel">(214) 614-6711</span>After 4:30 PM · <a href="https://statusfy.com/2146146711">Dallas status</a></div>
+<div class="card"><b>Lewisville and Plano</b><a href="https://statusfy.com/9723300066">Lewisville Parks status</a><br><a href="https://statusfy.com/9722102936">Plano status</a></div>
+<div class="card"><b>Grapevine</b><a href="https://gssasoccer.org/fields/">GSSA field status</a><br>Posted by 7:30 AM Saturday, 10 AM Sunday</div>
+</div>
+<p class="fine">A family tracker, not an official site of Albion SC Dallas, the Dallas Texans or any league. Club crests belong to their clubs. Weather from the National Weather Service. Tap the star on any venue to add it to My fields; your picks stay on this device.</p>
+</section>
+</main>
+<script>
+{
+const DEFAULT_MINE=["dallas-soccer-park","victory-fields","southwood","railroad-park","oak-grove","meadowmere","utd","russell-creek","toyota-18","toyota-turf"];
+const LABEL={open:"Open",closed:"Closed",partial:"Limited",unknown:"No feed"};
+const VAR={open:"var(--open)",closed:"var(--closed)",partial:"var(--part)",unknown:"var(--unk)"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const $=id=>document.getElementById(id);
+let mine,filter="mine",venues=[],run=null,wx=null,loaded=false;
+try{mine=new Set(JSON.parse(localStorage.getItem("fs-mine"))||DEFAULT_MINE)}catch(e){mine=new Set(DEFAULT_MINE)}
+try{if(localStorage.getItem("fs-v")!=="2"){["russell-creek","toyota-18","toyota-turf"].forEach(id=>mine.add(id));localStorage.setItem("fs-mine",JSON.stringify([...mine]));localStorage.setItem("fs-v","2")}filter=localStorage.getItem("fs-filter")||"mine"}catch(e){}
+const save=()=>{try{localStorage.setItem("fs-mine",JSON.stringify([...mine]));localStorage.setItem("fs-filter",filter)}catch(e){}};
+const toMs=t=>{if(!t)return 0;const n=typeof t==="number"?t:Date.parse(t);return n<1e12?n*1000:n};
+function ago(t){const ms=toMs(t);if(!ms)return"";const m=Math.round((Date.now()-ms)/60000);
+ if(m<1)return"just now";if(m<60)return m+" min ago";const h=Math.round(m/60);if(h<24)return h+" hr ago";const d=Math.round(h/24);return d+(d===1?" day ago":" days ago")}
+const fmt=t=>{const ms=toMs(t);return ms?new Date(ms).toLocaleString([],{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}):""};
+const st=v=>LABEL[v.state]?v.state:"unknown";
+const order={closed:0,partial:1,unknown:2,open:3};
+const STAR='<svg width="22" height="22" viewBox="0 0 24 24" fill="F" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
+const PIN='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+const BOLT='<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>';
+function srcRow(s){if(!s)return"";const u=safeUrl(s.url);const ms=toMs(s.updated);const old=ms&&Date.now()-ms>7*864e5;
+ return `<li><span class="lab">${u?`<a href="${esc(u)}">${esc(s.label)}</a>`:esc(s.label)}</span><span class="st">${esc(s.status)}</span>${ms?`<time title="Posted ${esc(fmt(s.updated))}" class="${old?"stale":""}">${esc(ago(s.updated))}</time>`:""}</li>`}
+function card(v){const s=st(v);const on=mine.has(v.id);
+ const map=v.address?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.address)}`:"";
+ return `<article class="v s-${s}"><div class="vh"><span class="badge s-${s}"><i></i>${LABEL[s]}</span>
+ <div class="nm"><h2>${esc(v.name)}</h2><div class="city">${esc(v.city||"")}${v.headline?" · "+esc(v.headline):""}</div>${Array.isArray(v.leagues)&&v.leagues.length?`<div class="tags">${v.leagues.map(l=>`<span>${esc(l)}</span>`).join("")}</div>`:""}</div>
+ <button class="star" data-id="${esc(v.id)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} My fields">${STAR.replace("F",on?"currentColor":"none")}</button></div>
+ ${v.note?`<p class="note">${esc(v.note)}</p>`:""}
+ <ul class="src">${srcRow(v.primary)}${(Array.isArray(v.also)?v.also:[]).map(srcRow).join("")}</ul>
+ ${v.address?`<div class="foot"><a class="btn" href="${esc(map)}">${PIN}Directions</a><span>${esc(v.address)}</span></div>`:""}
+ </article>`}
+function nextPost(){const d=new Date().getDay();return d===6?"7:00 AM":d===0?"8:00 AM":"2:00 PM"}
+function weather(){
+ if(!wx){$("wxg").innerHTML=`<div class="tile now"><small>Weather</small><div class="d">${loaded?"No weather posted yet. Use the radar and forecast links below.":"Loading weather…"}</div></div>`;$("storm").innerHTML="";return}
+ const n=wx.now||{};const ps=Array.isArray(wx.periods)?wx.periods.slice(0,3):[];
+ $("wxg").innerHTML=`<div class="tile now"><small>Now · ${esc(n.station||wx.area||"DFW")}</small><div class="t">${n.tempF!=null?esc(n.tempF)+"°":"–"}</div><div class="d">${esc(n.text||"")}${n.windMph!=null?` · wind ${esc(n.windMph)} mph`:""}</div>${n.at?`<div class="pop">Observed ${esc(ago(n.at))}</div>`:""}</div>`+
+  ps.map(p=>`<div class="tile"><small>${esc(p.name)}</small><div class="t">${p.tempF!=null?esc(p.tempF)+"°":"–"}</div><div class="d">${esc(p.short||"")}</div>${p.pop!=null?`<div class="pop ${p.pop>=40?"wet":""}">${esc(p.pop)}% chance of rain</div>`:""}</div>`).join("");
+ const al=Array.isArray(wx.alerts)?wx.alerts:[];const th=wx.thunder||{};
+ const severe=al.some(a=>/warning/i.test(a.event||""));
+ if(al.length||th.level==="high"||th.level==="moderate"){
+  const title=al.length?al.map(a=>a.event).join(" · "):(th.level==="high"?"Thunderstorms likely":"Thunderstorms possible");
+  const body=al.length?al.map(a=>a.headline||"").filter(Boolean).join(" "):(th.text||"");
+  $("storm").innerHTML=`<div class="storm ${severe?"severe":""}" role="status">${BOLT}<b>${esc(title)}</b><p>${esc(body)} Play stops when lightning is near and usually restarts 30 minutes after the last strike, so expect delays even at open fields.</p>
+  <div class="acts"><a class="btn" href="https://www.lightningmaps.org/#m=oss;t=3;s=0;o=0;b=;ts=0;y=32.85;x=-96.85;z=9;d=2;dl=2;dc=0;">See live strikes</a><a class="btn" href="https://radar.weather.gov/station/KFWS/standard">Open radar</a></div></div>`;
+ }else $("storm").innerHTML="";
+ $("wxasof").textContent=wx.asOf?`Weather updated ${ago(wx.asOf)}`:"";
+}
+function hero(){
+ const pool=venues.filter(v=>mine.has(v.id));const set=pool.length?pool:venues;const n=set.length;
+ const c={open:0,closed:0,partial:0,unknown:0};set.forEach(v=>c[st(v)]++);
+ const bad=c.closed+c.partial;const who=pool.length?"your":"tracked";
+ $("verdict").textContent=!loaded?"Checking your fields…":!n?"No venues yet.":bad?`${bad} of ${who} ${n} fields ${bad===1?"is":"are"} closed or limited.`:`All clear. No closures on ${who} fields.`;
+ if(loaded)$("lede").textContent=`${c.open} open${c.unknown?`, ${c.unknown} with no live feed`:""}. The league posts today's changes by ${nextPost()}; if it posts nothing new, fields are open.`;
+ $("meter").innerHTML=n?["closed","partial","open","unknown"].filter(k=>c[k]).map(k=>`<span style="flex-grow:${c[k]};background:${VAR[k]}"></span>`).join(""):"";
+ $("meter").setAttribute("aria-label",`${c.open} open, ${c.closed} closed, ${c.partial} limited, ${c.unknown} no feed`);
+ $("legend").innerHTML=n?["open","closed","partial","unknown"].filter(k=>c[k]||k==="open"||k==="closed").map(k=>`<span><i style="background:${VAR[k]}"></i><b>${c[k]}</b>${LABEL[k].toLowerCase()}</span>`).join(""):"";
+ if(run){$("live").textContent=`Checked ${ago(run.at)}${run.ok===false?" · last check had a problem, statuses may be out of date":""}`;$("pulse").classList.toggle("bad",run.ok===false)}
+}
+function render(){
+ document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
+ const q=$("q").value.trim().toLowerCase();
+ let rows=q?venues.filter(v=>(v.name+" "+(v.city||"")).toLowerCase().includes(q)):venues.filter(v=>filter==="all"||(filter==="mine"?mine.has(v.id):filter==="dpl"?(Array.isArray(v.leagues)&&v.leagues.includes("DPL")):(v.state==="closed"||v.state==="partial")));
+ rows.sort((a,b)=>order[st(a)]-order[st(b)]||String(a.name).localeCompare(b.name));
+ $("list").innerHTML=rows.length?rows.map(card).join(""):`<div class="empty">${!loaded?"Loading venues…":!venues.length?"No statuses have been posted yet.":q?"No venue matches that search.":filter==="dpl"?"No DPL venues found.":filter==="mine"?"No venues in My fields yet. Open All venues and tap the star on the fields you use.":"Nothing is closed or limited right now."}</div>`;
+ $("meta").textContent=loaded?`${rows.length} ${rows.length===1?"venue":"venues"}${run?` · last checked ${fmt(run.at)}`:""}`:"";
+ hero();weather();
+}
+document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;$("q").value="";save();render()});
+$("q").addEventListener("input",render);
+$("list").addEventListener("click",e=>{const b=e.target.closest(".star");if(!b)return;const id=b.dataset.id;mine.has(id)?mine.delete(id):mine.add(id);save();render()});
+setInterval(render,60000);
+async function load(){
+ try{
+  const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  const d=await r.json();
+  venues=Array.isArray(d.venues)?d.venues:[];run=d.run||null;wx=d.weather||null;loaded=true;render();
+ }catch(e){if(!loaded){$("live").textContent="Couldn't load statuses. The hotlines below always work.";$("pulse").classList.add("bad")}}
+}
+load();setInterval(load,5*60000);
+render();
+}
+</script>
+</body>
+</html>
