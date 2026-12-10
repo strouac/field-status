@@ -31,6 +31,19 @@
   },
   "state": "unknown"
  },
+ "camey": {
+  "address": "4800 Alta Oaks Ln, The Colony, TX 75056",
+  "city": "The Colony",
+  "headline": "City of The Colony",
+  "name": "Camey Soccer Complex",
+  "primary": {
+   "label": "City of The Colony",
+   "status": "All fields open",
+   "updated": 1796850845,
+   "url": "https://statusfy.com/4692174064"
+  },
+  "state": "open"
+ },
  "craig-ranch": {
   "address": "6375 Collin McKinney Pkwy, McKinney, TX",
   "city": "McKinney",
@@ -215,6 +228,19 @@
   },
   "state": "open"
  },
+ "montgomery-park": {
+  "address": "Montgomery Park, Farmers Branch, TX",
+  "city": "Farmers Branch",
+  "headline": "City of Farmers Branch",
+  "name": "Montgomery Park",
+  "primary": {
+   "label": "City of Farmers Branch",
+   "status": "It's A Go!",
+   "updated": 1791401926,
+   "url": "https://statusfy.com/2542772006/20"
+  },
+  "state": "open"
+ },
  "mountain-creek": {
   "address": "3800 S Belt Line Rd, Grand Prairie, TX",
   "city": "Grand Prairie",
@@ -241,6 +267,19 @@
    "status": "✅Open",
    "updated": "2026-10-31T06:07:00-05:00",
    "url": "https://gssasoccer.org/fields/"
+  },
+  "state": "open"
+ },
+ "oran-good": {
+  "address": "Oran Good Park, Farmers Branch, TX",
+  "city": "Farmers Branch",
+  "headline": "City of Farmers Branch",
+  "name": "Oran Good Park",
+  "primary": {
+   "label": "City of Farmers Branch",
+   "status": "All fields open",
+   "updated": 1796679295,
+   "url": "https://statusfy.com/2542772006"
   },
   "state": "open"
  },
@@ -423,6 +462,19 @@
    "status": "It's A Go!",
    "updated": 1793991000,
    "url": "https://statusfy.com/9723888556/16"
+  },
+  "state": "open"
+ },
+ "turner": {
+  "address": "5900 Turner St, The Colony, TX 75056",
+  "city": "The Colony",
+  "headline": "City of The Colony",
+  "name": "Turner Soccer Complex",
+  "primary": {
+   "label": "City of The Colony",
+   "status": "All fields open",
+   "updated": 1796850845,
+   "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
  },

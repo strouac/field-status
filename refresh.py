@@ -16,7 +16,14 @@ UA_NWS = "field-status-board (personal)"
 FEEDS = {"tcsl": "9723888556", "dallas": "2146146711", "lewisville": "9723300066",
          "plano": "9722102936", "mckinney": "4692536897", "carrollton": "9726952355",
          "fortworth": "8176726714", "cedarhill": "9722139229",
-         "grandprairie": "4694055505"}
+         "grandprairie": "4694055505", "farmersbranch": "2542772006",
+         "thecolony": "4692174064"}
+# City complexes with one feed line per field: venue -> (feed, [(field label, ext)], label)
+COMPLEXES = {"oran-good": ("farmersbranch", [("1", 1), ("2", 2), ("3", 3), ("4", 4), ("5", 5), ("6", 6), ("turf", 22)],
+                           "City of Farmers Branch"),
+             "montgomery-park": ("farmersbranch", [("soccer", 20)], "City of Farmers Branch"),
+             "turner": ("thecolony", [("1", 7), ("2", 8), ("3", 9), ("4", 10)], "City of The Colony"),
+             "camey": ("thecolony", [("North", 11), ("South", 12)], "City of The Colony")}
 # City lines shown under a league field: venue -> (feed, ext, label)
 CITY_LINES = {"re-good": ("carrollton", 5, "City of Carrollton"),
               "veterans": ("carrollton", 4, "City of Carrollton")}
@@ -81,6 +88,26 @@ def summarize(rows, exts, label_n):
     common = max(groups, key=lambda k: len(groups[k]))
     parts = [f"Fields {', '.join(v)} {k}" for k, v in groups.items() if k != common]
     return "; ".join(parts) + f"; others {common}", newest
+
+
+def complex_status(rows, fields):
+    """Return (state, status, updated, note) for a complex reported one field per line."""
+    got = [(n, rows[e]) for n, e in fields if e in rows]
+    if not got:
+        return None
+    up = max(r["updated"] for _, r in got)
+    if len(got) == 1:
+        r = got[0][1]
+        return classify(r["status"], r["cls"]), r["status"], up, r["comment"]
+    states = [(n, classify(r["status"], r["cls"])) for n, r in got]
+    open_n = [n for n, st in states if st == "open"]
+    if len(open_n) == len(got):
+        return "open", "All fields open", up, ""
+    if not open_n:
+        closed = all(st == "closed" for _, st in states)
+        return ("closed" if closed else "partial"), ("All fields closed" if closed else got[0][1]["status"]), up, ""
+    names = ", ".join(f"field {n}" if n.isdigit() else n for n in open_n)
+    return "partial", f"{len(open_n)} of {len(got)} fields open", up, f"Open: {names}."
 
 
 def ranges(nums):
@@ -199,6 +226,20 @@ def main():
         v["primary"] = {"label": label, "status": line_text(r), "updated": r["updated"],
                         "url": f"https://statusfy.com/{FEEDS[feed]}/{ext}"}
         v.pop("note", None)
+
+    for vid, (feed, fields, label) in COMPLEXES.items():
+        res = complex_status(feeds.get(feed, {}), fields)
+        if not res or vid not in venues:
+            continue
+        state, status, up, note = res
+        v = venues[vid]
+        v.update(headline=label, state=state)
+        v["primary"] = {"label": label, "status": status, "updated": up,
+                        "url": f"https://statusfy.com/{FEEDS[feed]}" + (f"/{fields[0][1]}" if len(fields) == 1 else "")}
+        if note:
+            v["note"] = note
+        else:
+            v.pop("note", None)
 
     # GSSA blocks curl; values come from an optional file written after a WebFetch.
     if gssa_file and Path(gssa_file).exists():
