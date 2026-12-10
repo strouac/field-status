@@ -101,6 +101,8 @@ h2{font:750 20px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0}
 .cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px}
 .card b{display:block;font-size:15px;margin-bottom:2px}
+.suggest .go{background:var(--open);color:light-dark(#fff,#04140d);border-color:transparent;min-height:44px;padding:0 18px}
+.suggest .go:hover{filter:brightness(1.08);background:var(--open)}
 .card .tel{font:700 17px Inter,sans-serif;white-space:nowrap;display:block;margin:4px 0}
 @media(max-width:600px){.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
 @media(prefers-reduced-motion:no-preference){.pulse{animation:p 2s infinite}@keyframes p{0%{box-shadow:0 0 0 0 rgba(47,210,122,.55)}70%,100%{box-shadow:0 0 0 10px rgba(47,210,122,0)}}}
@@ -153,6 +155,11 @@ h2{font:750 20px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0}
 <div class="card"><b>Lewisville and Plano</b><a href="https://statusfy.com/9723300066">Lewisville Parks status</a><br><a href="https://statusfy.com/9722102936">Plano status</a></div>
 <div class="card"><b>Grapevine</b><a href="https://gssasoccer.org/fields/">GSSA field status</a><br>Posted by 7:30 AM Saturday, 10 AM Sunday</div>
 </div>
+</section>
+<section class="info suggest">
+<h3>Missing a field?</h3>
+<p>Tell us the venue your team plays at and we'll look for a status feed to add it to the list.</p>
+<a class="btn go" href="FORM_URL" target="_blank" rel="noopener">Suggest a field</a>
 </section>
 </main>
 <script>
