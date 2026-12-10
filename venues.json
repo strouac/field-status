@@ -158,16 +158,25 @@
  "harold-patterson": {
   "address": "1000 W Bardin Rd, Arlington, TX 76017",
   "city": "Arlington",
-  "headline": "No public feed",
-  "leagues": [],
-  "name": "Harold Patterson Sports Center",
-  "note": "The City of Arlington doesn't post field closures online. Check your team app or coach, or call Arlington Parks athletic fields at 817-459-5473.",
+  "headline": "Arlington Soccer hotline",
+  "leagues": [
+   "Arlington Soccer"
+  ],
+  "name": "Harold Patterson Soccer Complex",
+  "note": "No online status. Call the Arlington Soccer rainout hotline at 817-522-4272. At the complex, a yellow light on the pole means a lightning delay; a red light means games are cancelled for the rest of the day.",
   "primary": {
-   "label": "City of Arlington park page",
-   "status": "No status feed",
-   "url": "https://www.arlingtontx.gov/Parks-Places/Parks-Trails/Park-Finder/Harold-Patterson-Sports-Center"
+   "label": "Arlington Soccer Association",
+   "status": "Rainout hotline 817-522-4272",
+   "url": "https://www.arlingtonsoccer.org/"
   },
-  "state": "unknown"
+  "state": "unknown",
+  "also": [
+   {
+    "label": "City of Arlington park page",
+    "status": "No status feed",
+    "url": "https://www.arlingtontx.gov/Parks-Places/Parks-Trails/Park-Finder/Harold-Patterson-Sports-Center"
+   }
+  ]
  },
  "keller-lions": {
   "address": "532 Keller Pkwy, Keller, TX",
