@@ -16,6 +16,7 @@
 --bg:light-dark(#f5f5f7,#1c1c1e);--bg2:light-dark(#ffffff,#2c2c2e);--hero:light-dark(#fbfbfd,#232325);--line:light-dark(#e5e5ea,#38383a);--line2:light-dark(#d2d2d7,#48484a);
 --ink:light-dark(#1d1d1f,#f2f2f4);--mute:light-dark(#6e6e73,#a1a1a6);--soft:light-dark(#f0f0f3,#333336);
 --open:light-dark(#248a3d,#30d158);--closed:light-dark(#d70015,#ff453a);--part:light-dark(#b25000,#ff9f0a);--unk:light-dark(#8e8e93,#8e8e93);
+--wet:light-dark(#0071e3,#409cff);--sky:light-dark(#eaf3ff,#25303d);
 --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;--disp:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -56,19 +57,27 @@ h1 .ic svg{width:.6em;height:.6em}
 .storm b{font:600 18px/1.25 var(--disp)}
 .storm p{margin:0;font-size:15px;color:var(--ink)}
 .storm .acts{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.wxsum{display:flex;align-items:center;gap:10px;margin:0 0 12px;font:600 20px/1.25 var(--disp);letter-spacing:-.015em}
+.wxsum svg{flex:none}
 .wxg{display:grid;gap:12px;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr))}
-.tile{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.tile{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column}
 .tile small{display:block;font-size:13px;color:var(--mute);font-weight:600}
-.tile .t{font:700 34px/1.1 var(--disp);letter-spacing:-.02em;margin:4px 0 2px}
+.tile .row{display:flex;align-items:center;gap:10px;margin:6px 0 2px}
+.tile .t{font:700 34px/1.1 var(--disp);letter-spacing:-.02em}
 .tile .d{font-size:14px}
-.tile .pop{font-size:13px;color:var(--mute);margin-top:4px}
-.tile .pop.wet{color:var(--part);font-weight:600}
+.tile.now{background:linear-gradient(160deg,var(--sky),var(--bg2) 70%)}
+.tile.now .row{gap:14px}.tile.now .t{font-size:46px}
+.wind{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:var(--mute);margin-top:6px}
+.rain{margin-top:auto;padding-top:10px;font-size:13px;color:var(--mute)}
+.rain .b{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:5px}
+.rain .b i{display:block;height:100%;border-radius:99px;background:var(--wet)}
+.rain.wet{color:var(--wet);font-weight:600}
 .btn{display:inline-flex;align-items:center;gap:7px;font:600 14px var(--sans);color:var(--ink);text-decoration:none;background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:0 13px;min-height:42px;white-space:nowrap}
 .btn:hover{background:var(--soft)}
 .wxlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
 .wxlinks span{font-size:13px;color:var(--mute);margin-left:4px}
 @media(max-width:860px){.wxg{grid-template-columns:repeat(3,minmax(0,1fr))}.wxg .now{grid-column:1/-1}}
-@media(max-width:420px){.tile{padding:12px}.tile .t{font-size:26px}}
+@media(max-width:420px){.tile{padding:12px}.tile .t{font-size:26px}.tile.now .t{font-size:38px}.tile:not(.now) .row svg{width:30px;height:30px}.wxsum{font-size:17px}}
 /* controls */
 .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:28px 6px}
 .seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:4px}
@@ -114,7 +123,7 @@ h2{font:600 20px/1.2 var(--disp);letter-spacing:-.015em;margin:0}
 .suggest .go{background:var(--open);color:light-dark(#fff,#0b1a10);border-color:transparent;min-height:44px;padding:0 18px}
 .suggest .go:hover{filter:brightness(1.08);background:var(--open)}
 .card .tel{font:700 17px var(--sans);white-space:nowrap;display:block;margin:4px 0}
-@media(max-width:600px){.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fld{gap:9px;padding:10px;font-size:14px;min-height:58px}.fld .ic{width:28px;height:28px}.fld .ic svg{width:15px;height:15px}.legend span{padding:6px 12px 7px}.legend b{font-size:22px}.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
+@media(max-width:600px){.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fld{gap:9px;padding:10px;font-size:14px;min-height:58px}.fld .ic{width:28px;height:28px}.fld .ic svg{width:15px;height:15px}.legend span{padding:6px 12px 7px}.legend b{font-size:22px}.bar{flex-direction:column;align-items:stretch}.search{max-width:none;flex:none}.seg button{flex:1;padding:0 8px}}
 @media(prefers-reduced-motion:no-preference){.pulse{animation:p 2s infinite}@keyframes p{0%{box-shadow:0 0 0 0 rgba(48,209,88,.5)}70%,100%{box-shadow:0 0 0 10px rgba(48,209,88,0)}}}
 </style>
 </head>
@@ -137,6 +146,7 @@ h2{font:600 20px/1.2 var(--disp);letter-spacing:-.015em;margin:0}
 <main class="wrap">
 <section class="wx" aria-label="Weather">
 <div id="storm"></div>
+<p class="wxsum" id="wxsum"></p>
 <div class="wxg" id="wxg"></div>
 <div class="wxlinks">
 <a class="btn" href="https://radar.weather.gov/station/KFWS/standard"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></svg>Live radar</a>
@@ -209,11 +219,45 @@ function card(v){const s=st(v);const on=mine.has(v.id);
  ${v.address?`<div class="foot"><a class="btn" href="${esc(map)}">${PIN}Directions</a><span>${esc(v.address)}</span></div>`:""}
  </article>`}
 function nextPost(){const d=new Date().getDay();return d===6?"7:00 AM":d===0?"8:00 AM":"2:00 PM"}
+const WXC={sun:"#ff9f0a",cloud:"light-dark(#aeb4bd,#8e9299)",cloud2:"light-dark(#d4d8de,#6c7078)",drop:"var(--wet)",bolt:"#ffcc00",moon:"light-dark(#8e8ce6,#c7c6ff)"};
+function wxKind(t,night){t=String(t||"").toLowerCase();
+ if(/thunder|t-storm|tstorm/.test(t))return"storm";if(/snow|sleet|ice|flurr|freezing/.test(t))return"snow";
+ if(/rain|shower|drizzle/.test(t))return"rain";if(/fog|haze|mist|smoke/.test(t))return"fog";
+ if(/partly|mostly sunny|mostly clear|few clouds|scattered clouds/.test(t))return night?"pmoon":"psun";
+ if(/cloud|overcast/.test(t))return"cloud";return night?"moon":"sun"}
+function wxIcon(k,z){const C=WXC;
+ const sun=(x,y,r)=>`<g stroke="${C.sun}" stroke-width="2.4" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>{const c=Math.cos(a*Math.PI/180),s=Math.sin(a*Math.PI/180);return `<line x1="${x+c*(r+4)}" y1="${y+s*(r+4)}" x2="${x+c*(r+8)}" y2="${y+s*(r+8)}"/>`}).join("")}</g><circle cx="${x}" cy="${y}" r="${r}" fill="${C.sun}"/>`;
+ const moon=(x,y,r)=>`<path d="M${x+r*.35} ${y-r}a${r} ${r} 0 1 0 ${r*.75} ${r*1.55}a${r*.8} ${r*.8} 0 0 1 -${r*.75} -${r*1.55}z" fill="${C.moon}"/>`;
+ const cloud=(f)=>`<path d="M14 38h22a9 9 0 0 0 0-18 13 13 0 0 0-24.5 3.5A7.3 7.3 0 0 0 14 38z" fill="${f}"/>`;
+ const drops=`<g stroke="${C.drop}" stroke-width="2.6" stroke-linecap="round"><line x1="18" y1="42" x2="16" y2="47"/><line x1="26" y1="42" x2="24" y2="47"/><line x1="34" y1="42" x2="32" y2="47"/></g>`;
+ const g={sun:sun(24,24,9),moon:moon(22,24,12),
+  psun:sun(18,17,7)+cloud(C.cloud),pmoon:`<g transform="translate(-4,-7) scale(.8)">${moon(22,24,12)}</g>`+cloud(C.cloud),
+  cloud:`<g transform="translate(6,-6) scale(.75)">${cloud(C.cloud2)}</g>`+cloud(C.cloud),
+  rain:`<g transform="translate(0,-6)">${cloud(C.cloud)}</g>`+drops,
+  storm:`<g transform="translate(0,-6)">${cloud(C.cloud)}</g><path d="M26 33l-6 9h5l-2 7 8-10h-5l2-6z" fill="${C.bolt}"/>`,
+  snow:`<g transform="translate(0,-6)">${cloud(C.cloud)}</g><g fill="${C.cloud}">${[17,25,33].map(x=>`<circle cx="${x}" cy="44" r="2.2"/>`).join("")}</g>`,
+  fog:`<g stroke="${C.cloud}" stroke-width="3" stroke-linecap="round"><line x1="10" y1="18" x2="38" y2="18"/><line x1="6" y1="26" x2="34" y2="26"/><line x1="12" y1="34" x2="42" y2="34"/></g>`};
+ return `<svg width="${z}" height="${z}" viewBox="0 0 48 48" aria-hidden="true">${g[k]||g.cloud}</svg>`}
+const isNight=n=>/night|tonight|overnight/i.test(n||"");
+const WIND='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></svg>';
+function rainBar(p){if(p==null)return"";const v=Math.max(0,Math.min(100,+p||0));return `<div class="rain ${v>=40?"wet":""}">Rain ${v}%<div class="b"><i style="width:${v}%"></i></div></div>`}
 function weather(){
  if(!wx){$("wxg").innerHTML=`<div class="tile now"><small>Weather</small><div class="d">${loaded?"No weather posted yet. Use the radar and forecast links below.":"Loading weather…"}</div></div>`;$("storm").innerHTML="";return}
  const n=wx.now||{};const ps=Array.isArray(wx.periods)?wx.periods.slice(0,3):[];
- $("wxg").innerHTML=`<div class="tile now"><small>Now · ${esc(n.station||wx.area||"DFW")}</small><div class="t">${n.tempF!=null?esc(n.tempF)+"°":"–"}</div><div class="d">${esc(n.text||"")}${n.windMph!=null?` · wind ${esc(n.windMph)} mph`:""}</div>${n.at?`<div class="pop">Observed ${esc(ago(n.at))}</div>`:""}</div>`+
-  ps.map(p=>`<div class="tile"><small>${esc(p.name)}</small><div class="t">${p.tempF!=null?esc(p.tempF)+"°":"–"}</div><div class="d">${esc(p.short||"")}</div>${p.pop!=null?`<div class="pop ${p.pop>=40?"wet":""}">${esc(p.pop)}% chance of rain</div>`:""}</div>`).join("");
+  const hr=new Date().getHours();const nowNight=hr<7||hr>=18;
+ $("wxg").innerHTML=`<div class="tile now"><small>Now · ${esc(n.station||wx.area||"DFW")}</small><div class="row">${wxIcon(wxKind(n.text,nowNight),64)}<span class="t">${n.tempF!=null?esc(n.tempF)+"°":"–"}</span></div><div class="d">${esc(n.text||"")}</div>${n.windMph!=null?`<span class="wind">${WIND}Wind ${esc(n.windMph)} mph${n.at?` · ${esc(ago(n.at))}`:""}</span>`:""}</div>`+
+  ps.map(p=>`<div class="tile"><small>${esc(p.name)}</small><div class="row">${wxIcon(wxKind(p.short,isNight(p.name)),40)}<span class="t">${p.tempF!=null?esc(p.tempF)+"°":"–"}</span></div><div class="d">${esc(p.short||"")}</div>${rainBar(p.pop)}</div>`).join("");
+ const th0=wx.thunder||{};const wet=ps.filter(p=>(p.pop||0)>=20).sort((a,b)=>(b.pop||0)-(a.pop||0))[0];
+ const cold=ps.filter(p=>p.tempF!=null&&p.tempF<=40).sort((a,b)=>a.tempF-b.tempF)[0];
+ const hot=ps.filter(p=>p.tempF!=null&&p.tempF>=95).sort((a,b)=>b.tempF-a.tempF)[0];
+ const nm=x=>x.toLowerCase()==="tonight"?"tonight":x.replace(/ Night$/," night");
+ let sk=nowNight?"moon":"sun",sum="";
+ if(th0.level==="high"||th0.level==="moderate"){sk="storm";sum=th0.level==="high"?"Storms likely, expect lightning delays":"Storms possible, watch for lightning"}
+ else if(wet){sk="rain";sum=`${wet.pop>=50?"Rain likely":"Chance of rain"} ${nm(wet.name)} (${wet.pop}%)`}
+ else if(ps.length){sum=`Dry through ${nm(ps[ps.length-1].name)}`}
+ if(cold)sum+=`${sum?" · ":""}bundle up, lows near ${cold.tempF}°`;
+ if(hot)sum+=`${sum?" · ":""}bring water, highs near ${hot.tempF}°`;
+ $("wxsum").innerHTML=sum?`${wxIcon(sk,30)}<span>${esc(sum)}</span>`:"";
  const al=Array.isArray(wx.alerts)?wx.alerts:[];const th=wx.thunder||{};
  const severe=al.some(a=>/warning/i.test(a.event||""));
  if(al.length||th.level==="high"||th.level==="moderate"){
