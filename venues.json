@@ -140,7 +140,7 @@
   "state": "unknown"
  },
  "harold-bacchus": {
-  "city": "North Texas",
+  "city": "Frisco",
   "headline": "League",
   "leagues": [
    "ECNL RL",
@@ -153,7 +153,15 @@
    "updated": 1793991001,
    "url": "https://statusfy.com/9723888556/12"
   },
-  "state": "open"
+  "state": "open",
+  "also": [
+   {
+    "label": "Frisco Parks, rectangle fields",
+    "status": "Athletic Field Rentals are closed from 11/26/2026 - 2/12/2027.",
+    "updated": 1796052166,
+    "url": "https://statusfy.com/9727341411/2"
+   }
+  ]
  },
  "harold-patterson": {
   "address": "1000 W Bardin Rd, Arlington, TX 76017",
@@ -282,7 +290,15 @@
    "updated": 1793991002,
    "url": "https://statusfy.com/9723888556/8"
   },
-  "state": "open"
+  "state": "open",
+  "also": [
+   {
+    "label": "City of Carrollton",
+    "status": "Open",
+    "updated": 1796841848,
+    "url": "https://statusfy.com/9726952355/5"
+   }
+  ]
  },
  "rolling-hills": {
   "city": "Fort Worth",
@@ -300,7 +316,15 @@
    "updated": 1793990999,
    "url": "https://statusfy.com/9723888556/17"
   },
-  "state": "open"
+  "state": "open",
+  "also": [
+   {
+    "label": "City of Fort Worth",
+    "status": "20 of 20 fields open",
+    "updated": 1794859593,
+    "url": "https://statusfy.com/8176726714"
+   }
+  ]
  },
  "russell-creek": {
   "address": "3500 McDermott Rd, Plano, TX 75025",
@@ -429,21 +453,21 @@
  "valley-ridge": {
   "address": "2850 Park Ridge Dr, Cedar Hill, TX",
   "city": "Cedar Hill",
-  "headline": "No public feed",
+  "headline": "City of Cedar Hill",
   "leagues": [
    "DPL"
   ],
   "name": "Valley Ridge Park",
-  "note": "Cedar Hill doesn't publish a field status line. Check your team app or coach.",
   "primary": {
-   "label": "Cedar Hill Athletics",
-   "status": "No status feed",
-   "url": "https://cedarhilltx.com/367/Athletics"
+   "label": "City of Cedar Hill",
+   "status": "Rained Out",
+   "updated": 1796561897,
+   "url": "https://statusfy.com/9722139229/3"
   },
-  "state": "unknown"
+  "state": "closed"
  },
  "veterans": {
-  "city": "North Texas",
+  "city": "Carrollton",
   "headline": "League",
   "leagues": [
    "ECNL RL",
@@ -456,7 +480,15 @@
    "updated": 1793991002,
    "url": "https://statusfy.com/9723888556/9"
   },
-  "state": "open"
+  "state": "open",
+  "also": [
+   {
+    "label": "City of Carrollton",
+    "status": "Open",
+    "updated": 1796841841,
+    "url": "https://statusfy.com/9726952355/4"
+   }
+  ]
  },
  "victory-fields": {
   "address": "4401 14th St, Plano, TX 75074",

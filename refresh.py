@@ -14,7 +14,12 @@ HERE = Path(__file__).resolve().parent
 UA_WEB = "Mozilla/5.0"
 UA_NWS = "field-status-board (personal)"
 FEEDS = {"tcsl": "9723888556", "dallas": "2146146711", "lewisville": "9723300066",
-         "plano": "9722102936", "mckinney": "4692536897"}
+         "plano": "9722102936", "mckinney": "4692536897", "carrollton": "9726952355",
+         "frisco": "9727341411", "fortworth": "8176726714", "cedarhill": "9722139229"}
+# City lines shown under a league field: venue -> (feed, ext, label)
+CITY_LINES = {"re-good": ("carrollton", 5, "City of Carrollton"),
+              "veterans": ("carrollton", 4, "City of Carrollton"),
+              "harold-bacchus": ("frisco", 2, "Frisco Parks, rectangle fields")}
 TCSL_IDS = {1: "athlete-factory", 2: "victory-fields", 3: "dallas-soccer-park", 4: "railroad-park",
             5: "southwood", 6: "fairview", 7: "winters-park", 8: "re-good", 9: "veterans",
             10: "lake-park", 11: "toyota-18", 12: "harold-bacchus", 14: "soccer-spectrum",
@@ -54,7 +59,7 @@ def classify(text, cls=""):
     t = (text or "").lower()
     if re.search(r"partial|some fields|delay|lightning|limited", t):
         return "partial"
-    if re.search(r"closed|cancel|paused|rainout|no play", t):
+    if re.search(r"closed|cancel|paused|rainout|rained out|no play", t):
         return "closed"
     if re.search(r"open|it's a go|let's play|play on", t):
         return "open"
@@ -163,6 +168,33 @@ def main():
                             updated=max((r["updated"] for _, r in fields), default=0))
         v["note"] = (f"Field{'s' if len(open_n) > 1 else ''} {ranges(open_n)} {'are' if len(open_n) > 1 else 'is'} open." if open_n and len(open_n) < total
                      else "All fields are open." if open_n else "All fields are closed.") + " The city has a lightning predictor here."
+
+    def line_text(r):
+        # "Info"/"Notice" carry their meaning in the message.
+        return r["comment"] if r["status"].lower() in ("info", "notice") and r["comment"] else r["status"]
+
+    for vid, (feed, ext, label) in CITY_LINES.items():
+        r = feeds.get(feed, {}).get(ext)
+        if r and vid in venues:
+            venues[vid]["also"] = [{"label": label, "status": line_text(r), "updated": r["updated"],
+                                    "url": f"https://statusfy.com/{FEEDS[feed]}/{ext}"}]
+
+    if "fortworth" in feeds:
+        fw = feeds["fortworth"]
+        fields = [fw[e] for e in range(52, 72) if e in fw]
+        if fields:
+            n_open = sum(classify(r["status"], r["cls"]) == "open" for r in fields)
+            venues["rolling-hills"]["also"] = [{"label": "City of Fort Worth", "status": f"{n_open} of {len(fields)} fields open",
+                                                "updated": max(r["updated"] for r in fields),
+                                                "url": f"https://statusfy.com/{FEEDS['fortworth']}"}]
+
+    if "cedarhill" in feeds and 3 in feeds["cedarhill"]:
+        r = feeds["cedarhill"][3]
+        v = venues["valley-ridge"]
+        v.update(headline="City of Cedar Hill", state=classify(r["status"], r["cls"]))
+        v["primary"] = {"label": "City of Cedar Hill", "status": line_text(r), "updated": r["updated"],
+                        "url": f"https://statusfy.com/{FEEDS['cedarhill']}/3"}
+        v.pop("note", None)
 
     # GSSA blocks curl; values come from an optional file written after a WebFetch.
     if gssa_file and Path(gssa_file).exists():
