@@ -9,7 +9,7 @@
 <style>
 /* VOICE: premium sports-tech app; calm, exact, confident; a parent reads it in two seconds.
    IDEA: a match-centre status screen: one verdict sentence, a live proportion bar, weather and lightning beside it, then crisp venue tiles.
-   PICTURE: the verdict plus a segmented status bar across a deep pitch-green hero, club crests in the top bar, a weather panel tucked under it.
+   PICTURE: the verdict plus a segmented status bar across a deep pitch-green hero, a weather panel tucked under it.
    COLOUR and TYPE: pitch-black green hero, paper-white body by day and near-black by night; status green, red and amber are the only accents. Archivo Expanded for display, Inter for text.
    LAYOUT: top bar, hero verdict and bar, weather and storm panel, segmented filter, two-column tiles, hotline cards. One column under 760px. */
 :root{color-scheme:light dark;
@@ -27,8 +27,6 @@ a{color:inherit}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;position:relative;z-index:1}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
 .brand i{width:28px;height:28px;border-radius:8px;background:linear-gradient(145deg,#2fd27a,#0f9f4f);display:grid;place-items:center}
-.crests{display:flex;gap:8px}
-.crests img{width:46px;height:46px;object-fit:contain;background:#fff;border-radius:12px;padding:5px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .heroin{position:relative;z-index:1;padding:clamp(24px,5vw,52px) 0 clamp(26px,4vw,40px)}
 .live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#b9cbbf;margin-bottom:14px}
 .pulse{width:9px;height:9px;border-radius:50%;background:#2fd27a}
@@ -105,7 +103,7 @@ h2{font:750 20px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0}
 .card b{display:block;font-size:15px;margin-bottom:2px}
 .card .tel{font:700 17px Inter,sans-serif;white-space:nowrap;display:block;margin:4px 0}
 .fine{font-size:13px;color:var(--mute);margin-top:24px}
-@media(max-width:600px){.crests img{width:38px;height:38px}.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
+@media(max-width:600px){.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
 @media(prefers-reduced-motion:no-preference){.pulse{animation:p 2s infinite}@keyframes p{0%{box-shadow:0 0 0 0 rgba(47,210,122,.55)}70%,100%{box-shadow:0 0 0 10px rgba(47,210,122,0)}}}
 </style>
 </head>
@@ -114,7 +112,6 @@ h2{font:750 20px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0}
 <div class="wrap">
 <div class="top">
 <div class="brand"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z" fill="#fff" stroke="none"/></svg></i>Matchday Field Status</div>
-<div class="crests" aria-label="Our teams"><img src="logos/albion.png" alt="Albion SC Dallas"><img src="logos/texans.png" alt="Dallas Texans Soccer Club"></div>
 </div>
 <div class="heroin">
 <div class="live"><span class="pulse" id="pulse"></span><span id="live">Loading statuses…</span></div>
@@ -157,7 +154,7 @@ h2{font:750 20px/1.15 Archivo,sans-serif;font-stretch:112%;margin:0}
 <div class="card"><b>Lewisville and Plano</b><a href="https://statusfy.com/9723300066">Lewisville Parks status</a><br><a href="https://statusfy.com/9722102936">Plano status</a></div>
 <div class="card"><b>Grapevine</b><a href="https://gssasoccer.org/fields/">GSSA field status</a><br>Posted by 7:30 AM Saturday, 10 AM Sunday</div>
 </div>
-<p class="fine">A family tracker, not an official site of Albion SC Dallas, the Dallas Texans or any league. Club crests belong to their clubs. Weather from the National Weather Service. Tap the star on any venue to add it to My fields; your picks stay on this device.</p>
+<p class="fine">A family tracker, not an official site of Albion SC Dallas, the Dallas Texans or any league. Weather from the National Weather Service. Tap the star on any venue to add it to My fields; your picks stay on this device.</p>
 </section>
 </main>
 <script>

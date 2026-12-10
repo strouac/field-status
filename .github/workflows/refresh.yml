@@ -48,7 +48,7 @@ jobs:
       - name: Build the site
         run: |
           mkdir -p _site
-          cp -r index.html data.json logos _site/
+          cp -r index.html data.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
