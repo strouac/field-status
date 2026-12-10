@@ -110,6 +110,41 @@ def complex_status(rows, fields):
     return "partial", f"{len(open_n)} of {len(got)} fields open", up, f"Open: {names}."
 
 
+def irving_isa():
+    """Irving Soccer Association page: {field name: 'Available'/'Not Available'}."""
+    s = fetch("https://irvingsoccer.org/field-status/")
+    rows = {}
+    for blk in s.split('class="row fields"')[1:]:
+        n = re.search(r"<h4>\s*(.*?)\s*</h4>", blk, re.S)
+        st = re.search(r'class="(yes|no)">\s*(.*?)\s*</div>', blk, re.S)
+        if n and st:
+            rows[html.unescape(n.group(1)).strip()] = (st.group(1), html.unescape(st.group(2)).strip())
+    if not rows:
+        raise RuntimeError("no rows parsed: irving")
+    return rows
+
+
+def mesquite():
+    """City of Mesquite field page: {field name: (color, epoch)} for soccer fields."""
+    from zoneinfo import ZoneInfo
+    s = fetch("https://apps.cityofmesquite.com/pard/fields-app.php")
+    s = s[s.find("Soccer Fields"):]
+    s = s[:s.find("Softball Fields")] if "Softball Fields" in s else s
+    rows = {}
+    for color, name, ts in re.findall(r'alt="(\w+)".*?<td class="topborder">\s*(.*?)\s*(?:&nbsp;)?</td>\s*'
+                                      r'<td class="topborder"><span class="style1">\s*([\d-]+ [\d:]+)', s, re.S):
+        up = datetime.strptime(ts, "%Y-%m-%d %H:%M:%S").replace(tzinfo=ZoneInfo("America/Chicago"))
+        rows[html.unescape(name).strip()] = (color.lower(), int(up.timestamp()))
+    if not rows:
+        raise RuntimeError("no rows parsed: mesquite")
+    return rows
+
+
+MESQUITE = {"eastfield": [str(i) for i in range(1, 25)], "bruton": ["1", "2", "3", "4"], "eastglen": [""]}
+MESQ_NAME = {"eastfield": "Eastfield ({})", "bruton": "Bruton {}", "eastglen": "Eastglen"}
+MESQ_TEXT = {"green": "Open", "yellow": "Game-time decision", "red": "Closed"}
+
+
 def ranges(nums):
     out, start, prev = [], None, None
     for n in nums:
@@ -240,6 +275,36 @@ def main():
             v["note"] = note
         else:
             v.pop("note", None)
+
+    try:
+        isa = irving_isa()
+        for vid, key in (("irving-soccer-complex", "Irving Soccer Fields"), ("trinity-view", "Trinity View")):
+            if key in isa and vid in venues:
+                cls, txt = isa[key]
+                venues[vid]["state"] = "open" if cls == "yes" else "closed"
+                venues[vid]["primary"].update(status=txt)
+    except Exception:
+        failed.append("irving")
+
+    try:
+        mq = mesquite()
+        for vid, nums in MESQUITE.items():
+            rows = {n: {"status": MESQ_TEXT.get(mq[MESQ_NAME[vid].format(n)][0], "Unknown"), "comment": "",
+                        "updated": mq[MESQ_NAME[vid].format(n)][1],
+                        "cls": {"green": "1", "yellow": "2", "red": "3"}.get(mq[MESQ_NAME[vid].format(n)][0], "")}
+                    for n in nums if MESQ_NAME[vid].format(n) in mq}
+            res = complex_status(rows, [(n or "1", n) for n in nums])
+            if res and vid in venues:
+                state, status, up, note = res
+                v = venues[vid]
+                v["state"] = state
+                v["primary"].update(status=status, updated=up)
+                if note:
+                    v["note"] = note
+                else:
+                    v.pop("note", None)
+    except Exception:
+        failed.append("mesquite")
 
     # GSSA blocks curl; values come from an optional file written after a WebFetch.
     if gssa_file and Path(gssa_file).exists():

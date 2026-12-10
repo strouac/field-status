@@ -31,6 +31,18 @@
   },
   "state": "unknown"
  },
+ "bruton": {
+  "city": "Mesquite",
+  "headline": "City of Mesquite",
+  "name": "Bruton Soccer Fields",
+  "primary": {
+   "label": "City of Mesquite",
+   "status": "All fields open",
+   "updated": 1796850009,
+   "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
+  },
+  "state": "open"
+ },
  "camey": {
   "address": "4800 Alta Oaks Ln, The Colony, TX 75056",
   "city": "The Colony",
@@ -87,6 +99,31 @@
    "url": "https://statusfy.com/9723888556/3"
   },
   "state": "open"
+ },
+ "eastfield": {
+  "city": "Mesquite",
+  "headline": "City of Mesquite",
+  "name": "Eastfield Soccer Complex",
+  "primary": {
+   "label": "City of Mesquite",
+   "status": "All fields closed",
+   "updated": 1796850009,
+   "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
+  },
+  "state": "closed",
+  "address": "Eastfield Soccer Complex, Mesquite, TX"
+ },
+ "eastglen": {
+  "city": "Mesquite",
+  "headline": "City of Mesquite",
+  "name": "Eastglen Field",
+  "primary": {
+   "label": "City of Mesquite",
+   "status": "Closed",
+   "updated": 1796850009,
+   "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
+  },
+  "state": "closed"
  },
  "fairview": {
   "city": "Fairview",
@@ -174,6 +211,19 @@
     "url": "https://www.arlingtontx.gov/Parks-Places/Parks-Trails/Park-Finder/Harold-Patterson-Sports-Center"
    }
   ]
+ },
+ "irving-soccer-complex": {
+  "city": "Irving",
+  "headline": "Irving Soccer Association",
+  "name": "Irving Soccer Complex",
+  "primary": {
+   "label": "Irving Soccer Association",
+   "status": "Not Available",
+   "updated": 0,
+   "url": "https://irvingsoccer.org/field-status/"
+  },
+  "state": "closed",
+  "address": "3585 World Cup Way, Irving, TX 75038"
  },
  "keller-lions": {
   "address": "532 Keller Pkwy, Keller, TX",
@@ -464,6 +514,19 @@
    "url": "https://statusfy.com/9723888556/16"
   },
   "state": "open"
+ },
+ "trinity-view": {
+  "city": "Irving",
+  "headline": "Irving Soccer Association",
+  "name": "Trinity View Park",
+  "primary": {
+   "label": "Irving Soccer Association",
+   "status": "Not Available",
+   "updated": 0,
+   "url": "https://irvingsoccer.org/field-status/"
+  },
+  "state": "closed",
+  "address": "Trinity View Park, Irving, TX"
  },
  "turner": {
   "address": "5900 Turner St, The Colony, TX 75056",
