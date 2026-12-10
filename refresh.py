@@ -17,13 +17,90 @@ FEEDS = {"tcsl": "9723888556", "dallas": "2146146711", "lewisville": "9723300066
          "plano": "9722102936", "mckinney": "4692536897", "carrollton": "9726952355",
          "fortworth": "8176726714", "cedarhill": "9722139229",
          "grandprairie": "4694055505", "farmersbranch": "2542772006",
-         "thecolony": "4692174064"}
+         "thecolony": "4692174064", "euless": "8175005156", "greenhill": "2149351230",
+         "duncanville": "2148941510", "trophyclub": "6822146024", "garland": "4692403881",
+         "u90c": "2143801028", "frisco": "9727341411", "littleelm": "9727840999",
+         "allen": "4692144255", "whitesettlement": "8178807868"}
 # City complexes with one feed line per field: venue -> (feed, [(field label, ext)], label)
 COMPLEXES = {"oran-good": ("farmersbranch", [("1", 1), ("2", 2), ("3", 3), ("4", 4), ("5", 5), ("6", 6), ("turf", 22)],
                            "City of Farmers Branch"),
              "montgomery-park": ("farmersbranch", [("soccer", 20)], "City of Farmers Branch"),
              "turner": ("thecolony", [("1", 7), ("2", 8), ("3", 9), ("4", 10)], "City of The Colony"),
-             "camey": ("thecolony", [("North", 11), ("South", 12)], "City of The Colony")}
+             "camey": ("thecolony", [("North", 11), ("South", 12)], "City of The Colony"),
+             "arlington-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "grauwyler-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "crown-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "benito-juarez-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "webb-chapel-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "midway-park-euless": ("euless", [('practices', 12)], "City of Euless"),
+             "randall-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "bob-eden-park": ("euless", [('practices', 14)], "City of Euless"),
+             "kiest-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "harry-s-moss-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "samuell-garland-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "bluff-view-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "sorcey-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "jaycee-zaragoza-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "k-b-polk-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "audelia-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "john-c-phelps-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "willie-mae-butler-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "beckley-saner-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "west-park-euless": ("euless", [('practices', 13)], "City of Euless"),
+             "buckner-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "greenhill": ("greenhill", [('Field 1', 1), ('Field 2', 2), ('Field 5', 3), ('Field 6', 4)], "Greenhill School"),
+             "josey-ranch": ("carrollton", [('Josey Ranch #7', 6)], "City of Carrollton"),
+             "sargent-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "samuell-grand-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "valley-view-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "anderson-bonner-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "northwood-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "fair-oaks-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "william-blair-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "lawnview-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "singing-hills-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "fretz-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "danieldale-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "rosemeade": ("carrollton", [('practice', 12)], "City of Carrollton"),
+             "hulcy-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "harrington-park": ("duncanville", [('soccer', 7)], "City of Duncanville"),
+             "lake-highlands-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "timberglen-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "campbell-green-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "lakeland-hills-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "gateway-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "ferguson-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "umphress-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "holcomb-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "crawford-memorial-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "j-p-hawn-park-dallas": ("dallas", [('city', 1)], "City of Dallas"),
+             "trophy-club-park": ("trophyclub", [('park', 1)], "Trophy Club Parks"),
+             "gateway-fw": ("fortworth", [('grass 1', 12), ('grass 2', 13), ('synthetic 3', 14), ('synthetic 4', 15), ('synthetic 5', 16)], "City of Fort Worth"),
+             "bill-cody": ("garland", [('rental', 7)], "City of Garland"),
+             "cullom": ("garland", [('rental', 10)], "City of Garland"),
+             "toca-the-colony": ("u90c", [('TOCA', 1)], "U90C Sports"),
+             "lou-huff": ("garland", [('rental', 11)], "City of Garland"),
+             "carpenter-park": ("plano", [('free play', 14)], "City of Plano"),
+             "independence-park-tc": ("trophyclub", [('park', 2)], "Trophy Club Parks"),
+             "z-plex": ("u90c", [('Z-Plex', 9)], "U90C Sports"),
+             "north-park-fw": ("fortworth", [('1', 23), ('2', 24), ('3', 25), ('4', 26), ('5', 27), ('6', 28), ('7', 29), ('8', 30), ('9', 31)], "City of Fort Worth"),
+             "sycamore-fw": ("fortworth", [('1', 72), ('2', 73), ('3', 74), ('4', 75), ('5', 76)], "City of Fort Worth"),
+             "jack-carter": ("plano", [('reservations', 8)], "City of Plano"),
+             "bb-owen": ("thecolony", [('Blue', 13), ('Red', 14)], "City of The Colony"),
+             "high-point": ("plano", [('reservations', 8)], "City of Plano"),
+             "harmon-fw": ("fortworth", [('1', 17), ('2', 18), ('3', 19), ('4', 20), ('5', 21), ('6', 22)], "City of Fort Worth"),
+             "alliance-fw": ("fortworth", [('1', 1), ('2', 2), ('3', 3)], "City of Fort Worth"),
+             "shawnee-trail": ("frisco", [('rectangle', 22)], "Frisco Parks"),
+             "little-elm-park": ("littleelm", [('soccer', 3)], "Little Elm Parks"),
+             "northwest-fw": ("fortworth", [('1', 32), ('2', 33), ('3', 34), ('4', 35), ('5', 36), ('6', 37)], "City of Fort Worth"),
+             "rockwood-fw": ("fortworth", [('1', 38), ('2', 39), ('3', 40), ('4', 41)], "City of Fort Worth"),
+             "bf-phillips": ("frisco", [('rectangle', 4)], "Frisco Parks"),
+             "warren": ("frisco", [('rectangle', 6)], "Frisco Parks"),
+             "northeast-cp-frisco": ("frisco", [('rectangle', 7)], "Frisco Parks"),
+             "celebration-park": ("allen", [('youth soccer', 7)], "City of Allen"),
+             "z-boaz-fw": ("fortworth", [('1', 81), ('2', 82)], "City of Fort Worth"),
+             "chisholm-trail-fw": ("fortworth", [('1', 4), ('2', 5)], "City of Fort Worth"),
+             "central-park-ws": ("whitesettlement", [('complex', 4)], "City of White Settlement")}
 # City lines shown under a league field: venue -> (feed, ext, label)
 CITY_LINES = {"re-good": ("carrollton", 5, "City of Carrollton"),
               "veterans": ("carrollton", 4, "City of Carrollton")}
@@ -64,9 +141,9 @@ def statusfy(dnis):
 
 def classify(text, cls=""):
     t = (text or "").lower()
-    if re.search(r"partial|some fields|delay|lightning|limited", t):
+    if re.search(r"partial|some fields|delay|lightning|limited|questionable|game.time", t):
         return "partial"
-    if re.search(r"closed|cancel|paused|rainout|rained out|no play", t):
+    if re.search(r"closed|cancel|paused|rainout|rained out|no play|not available", t):
         return "closed"
     if re.search(r"open|it's a go|let's play|play on", t):
         return "open"
@@ -98,6 +175,8 @@ def complex_status(rows, fields):
     up = max(r["updated"] for _, r in got)
     if len(got) == 1:
         r = got[0][1]
+        if r["status"].lower() in ("info", "notice") and r["comment"]:
+            return classify(r["comment"], r["cls"]), r["comment"], up, ""
         return classify(r["status"], r["cls"]), r["status"], up, r["comment"]
     states = [(n, classify(r["status"], r["cls"])) for n, r in got]
     open_n = [n for n, st in states if st == "open"]
@@ -108,6 +187,35 @@ def complex_status(rows, fields):
         return ("closed" if closed else "partial"), ("All fields closed" if closed else got[0][1]["status"]), up, ""
     names = ", ".join(f"field {n}" if n.isdigit() else n for n in open_n)
     return "partial", f"{len(open_n)} of {len(got)} fields open", up, f"Open: {names}."
+
+
+def set_note(v, note):
+    """Live note plus the venue's fixed "baseNote", if any."""
+    text = " ".join(x for x in (v.get("baseNote"), note) if x)
+    if text:
+        v["note"] = text
+    else:
+        v.pop("note", None)
+
+
+def ct_epoch(text, fmt):
+    from zoneinfo import ZoneInfo
+    try:
+        return int(datetime.strptime(text.strip(), fmt).replace(tzinfo=ZoneInfo("America/Chicago")).timestamp())
+    except ValueError:
+        return 0
+
+
+def hurst():
+    """Hurst United posts one image named status_<athletic complex><community park>.png (o=open, c=closed)."""
+    s = fetch("https://hurstunited.com/")
+    m = re.search(r"status_([oc])([oc])\.png", s)
+    if not m:
+        raise RuntimeError("no status image: hurst")
+    up = re.search(r"Last updated:\s*([\d-]+ [\d:]+ [AP]M)", s)
+    up = ct_epoch(up.group(1), "%m-%d-%y %I:%M %p") if up else 0
+    word = {"o": "Open", "c": "Closed"}
+    return {"hurst-athletic": (word[m.group(1)], up), "hurst-community-park": (word[m.group(2)], up)}
 
 
 def irving_isa():
@@ -271,10 +379,7 @@ def main():
         v.update(headline=label, state=state)
         v["primary"] = {"label": label, "status": status, "updated": up,
                         "url": f"https://statusfy.com/{FEEDS[feed]}" + (f"/{fields[0][1]}" if len(fields) == 1 else "")}
-        if note:
-            v["note"] = note
-        else:
-            v.pop("note", None)
+        set_note(v, note)
 
     try:
         isa = irving_isa()
@@ -306,10 +411,18 @@ def main():
     except Exception:
         failed.append("mesquite")
 
-    # GSSA blocks curl; values come from an optional file written after a WebFetch.
+    try:
+        for vid, (txt, up) in hurst().items():
+            if vid in venues:
+                venues[vid]["state"] = classify(txt)
+                venues[vid]["primary"].update(status=txt, updated=up)
+    except Exception:
+        failed.append("hurst")
+
+    # GSSA blocks scripts; values come from an optional file written after a WebFetch.
     if gssa_file and Path(gssa_file).exists():
         g = json.loads(Path(gssa_file).read_text())
-        for vid in ("oak-grove", "meadowmere"):
+        for vid in ("oak-grove", "meadowmere", "bob-jones-park"):
             if vid in g:
                 venues[vid]["primary"].update(status=g[vid]["status"], updated=g[vid]["updated"])
                 venues[vid]["state"] = classify(g[vid]["status"])

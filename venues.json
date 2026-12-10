@@ -1,4 +1,59 @@
 {
+ "alliance-fw": {
+  "address": "Alliance Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Alliance Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields closed",
+   "updated": 1794946876,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "closed"
+ },
+ "anderson-bonner-park-dallas": {
+  "address": "Anderson Bonner Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Anderson-Bonner Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "andy-brown-west": {
+  "address": "363 N Denton Tap Rd, Coppell, TX",
+  "city": "Coppell",
+  "headline": "Coppell Youth Soccer hotline",
+  "name": "Andy Brown Park West",
+  "note": "No online status. Call the Coppell Youth Soccer hotline at 972-436-8648. CYSA also posts alerts on Facebook and its 'CYSA Alerts' Telegram channel.",
+  "primary": {
+   "label": "Coppell Youth Soccer",
+   "status": "Hotline 972-436-8648"
+  },
+  "state": "unknown"
+ },
+ "arlington-park-dallas": {
+  "address": "Arlington Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Arlington Park (Dallas)",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "athlete-factory": {
   "city": "Frisco",
   "headline": "League",
@@ -14,6 +69,49 @@
    "url": "https://statusfy.com/9723888556/1"
   },
   "state": "open"
+ },
+ "audelia-park-dallas": {
+  "address": "Audelia Manor Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Audelia Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "bb-owen": {
+  "address": "BB Owen Park, The Colony, TX",
+  "city": "The Colony",
+  "headline": "City of The Colony",
+  "name": "BB Owen Complex",
+  "primary": {
+   "label": "City of The Colony",
+   "status": "All fields open",
+   "updated": 1796850845,
+   "url": "https://statusfy.com/4692174064"
+  },
+  "state": "open"
+ },
+ "beckley-saner-park-dallas": {
+  "address": "Beckley Saner Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Beckley-Saner Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
  },
  "benbrook": {
   "address": "1655 Winscott Rd, Fort Worth, TX",
@@ -31,6 +129,117 @@
   },
   "state": "unknown"
  },
+ "benito-juarez-park-dallas": {
+  "address": "Benito Juarez Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Benito Juarez Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "bf-phillips": {
+  "address": "BF Phillips Community Park, Frisco, TX",
+  "city": "Frisco",
+  "headline": "Frisco Parks",
+  "name": "B.F. Phillips Community Park",
+  "primary": {
+   "label": "Frisco Parks",
+   "status": "Athletic Field Rentals are closed from 11/26/2026 - 2/12/2027.",
+   "updated": 1796052166,
+   "url": "https://statusfy.com/9727341411/4"
+  },
+  "state": "closed"
+ },
+ "bicentennial-park": {
+  "address": "Bicentennial Park, Southlake, TX",
+  "city": "Southlake",
+  "headline": "No public feed",
+  "name": "Bicentennial Park",
+  "note": "GSSA's field page doesn't list a status for Bicentennial. Check your team app or coach.",
+  "primary": {
+   "label": "Grapevine-Southlake SA field page",
+   "status": "No status posted",
+   "url": "https://gssasoccer.org/fields"
+  },
+  "state": "unknown"
+ },
+ "bill-cody": {
+  "address": "Bill Cody Park, Garland, TX",
+  "city": "Garland",
+  "headline": "City of Garland",
+  "name": "Bill Cody rental field",
+  "primary": {
+   "label": "City of Garland",
+   "status": "Open",
+   "updated": 1777907015,
+   "url": "https://statusfy.com/4692403881/7"
+  },
+  "state": "open",
+  "note": "City rental field line.",
+  "baseNote": "City rental field line."
+ },
+ "bluff-view-park-dallas": {
+  "address": "Bluffview Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Bluff View Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "bob-eden-park": {
+  "address": "Bob Eden Park, Euless, TX",
+  "city": "Euless",
+  "headline": "City of Euless",
+  "name": "Bob Eden Park",
+  "primary": {
+   "label": "City of Euless",
+   "status": "It's A Go!",
+   "updated": 1793387024,
+   "url": "https://statusfy.com/8175005156/14"
+  },
+  "state": "open",
+  "note": "City line for practices on all sports fields at this park. All practices are a go",
+  "baseNote": "City line for practices on all sports fields at this park."
+ },
+ "bob-jones-park": {
+  "address": "Bob Jones Park, Southlake, TX",
+  "city": "Southlake",
+  "headline": "Grapevine-Southlake SA",
+  "name": "Bob Jones Park",
+  "primary": {
+   "label": "Grapevine-Southlake SA",
+   "status": "❌Closed – End of Season",
+   "url": "https://gssasoccer.org/fields",
+   "updated": "2026-12-05T07:58:00-06:00"
+  },
+  "state": "closed"
+ },
+ "breckinridge-park": {
+  "address": "3555 Brand Rd, Richardson, TX",
+  "city": "Richardson",
+  "headline": "No public feed",
+  "name": "Breckinridge Park",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
+ },
  "bruton": {
   "city": "Mesquite",
   "headline": "City of Mesquite",
@@ -43,6 +252,21 @@
   },
   "state": "open"
  },
+ "buckner-park-dallas": {
+  "address": "Buckner Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Buckner Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "camey": {
   "address": "4800 Alta Oaks Ln, The Colony, TX 75056",
   "city": "The Colony",
@@ -53,6 +277,77 @@
    "status": "All fields open",
    "updated": 1796850845,
    "url": "https://statusfy.com/4692174064"
+  },
+  "state": "open"
+ },
+ "campbell-green-park-dallas": {
+  "address": "Campbell Green Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Campbell Green Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "carpenter-park": {
+  "address": "Carpenter Park, Plano, TX",
+  "city": "Plano",
+  "headline": "City of Plano",
+  "name": "Carpenter Park",
+  "primary": {
+   "label": "City of Plano",
+   "status": "Closed",
+   "updated": 1796317525,
+   "url": "https://statusfy.com/9722102936/14"
+  },
+  "state": "closed",
+  "note": "City line for free play on the synthetic fields. Community Free Play at Carpenter Park Synthetic Fields is closed for the current athletic season. Holiday Free Play will occur December 21-23 and 28-30 from 4pm-8pm.",
+  "baseNote": "City line for free play on the synthetic fields."
+ },
+ "celebration-park": {
+  "address": "Celebration Park, Allen, TX",
+  "city": "Allen",
+  "headline": "City of Allen",
+  "name": "Celebration Park",
+  "primary": {
+   "label": "City of Allen",
+   "status": "Closed",
+   "updated": 1796849342,
+   "url": "https://statusfy.com/4692144255/7"
+  },
+  "state": "closed",
+  "note": "All Fields are closed for maintenance."
+ },
+ "central-park-ws": {
+  "address": "Central Park, White Settlement, TX",
+  "city": "White Settlement",
+  "headline": "City of White Settlement",
+  "name": "Central Park soccer/football complex",
+  "primary": {
+   "label": "City of White Settlement",
+   "status": "It's A Go!",
+   "updated": 1796829027,
+   "url": "https://statusfy.com/8178807868/4"
+  },
+  "state": "open",
+  "note": "All games and/or practices scheduled for 12.09.26 will be played as scheduled."
+ },
+ "chisholm-trail-fw": {
+  "address": "Chisholm Trail Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Chisholm Trail Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1794855328,
+   "url": "https://statusfy.com/8176726714"
   },
   "state": "open"
  },
@@ -72,6 +367,51 @@
    "url": "https://statusfy.com/4692536897"
   },
   "state": "partial"
+ },
+ "crawford-memorial-park-dallas": {
+  "address": "Crawford Memorial Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Crawford Memorial Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "crown-park-dallas": {
+  "address": "Crown Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Crown Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "cullom": {
+  "address": "Cullom Park, Garland, TX",
+  "city": "Garland",
+  "headline": "City of Garland",
+  "name": "Cullom rental field",
+  "primary": {
+   "label": "City of Garland",
+   "status": "Open",
+   "updated": 1754423438,
+   "url": "https://statusfy.com/4692403881/10"
+  },
+  "state": "open",
+  "note": "City rental field line.",
+  "baseNote": "City rental field line."
  },
  "dallas-soccer-park": {
   "address": "2100 Walnut Hill Ln, Dallas, TX 75229",
@@ -100,6 +440,21 @@
   },
   "state": "open"
  },
+ "danieldale-park-dallas": {
+  "address": "Danieldale Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Danieldale Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "eastfield": {
   "city": "Mesquite",
   "headline": "City of Mesquite",
@@ -125,6 +480,21 @@
   },
   "state": "closed"
  },
+ "fair-oaks-park-dallas": {
+  "address": "Fair Oaks Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Fair Oaks Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "fairview": {
   "city": "Fairview",
   "headline": "League",
@@ -141,6 +511,21 @@
   },
   "state": "open"
  },
+ "ferguson-park-dallas": {
+  "address": "Ferguson Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Ferguson Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "field-house": {
   "city": "North Texas",
   "headline": "League",
@@ -156,6 +541,33 @@
    "url": "https://statusfy.com/9723888556/15"
   },
   "state": "open"
+ },
+ "freedom-park": {
+  "address": "1501 Coffeyville Trail, Grand Prairie, TX",
+  "city": "Grand Prairie",
+  "headline": "No public feed",
+  "name": "Freedom Park",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
+ },
+ "fretz-park-dallas": {
+  "address": "Fretz Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Fretz Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
  },
  "frisco-heritage": {
   "address": "14040 Eldorado Pkwy, Frisco, TX",
@@ -189,6 +601,89 @@
   },
   "state": "unknown"
  },
+ "gateway-fw": {
+  "address": "Gateway Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Gateway Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1794853590,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "open"
+ },
+ "gateway-park-dallas": {
+  "address": "Gateway Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Gateway Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "grauwyler-park-dallas": {
+  "address": "Grauwyler Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Grauwyler Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "greenhill": {
+  "address": "4141 Spring Valley Rd, Addison, TX",
+  "city": "Addison",
+  "headline": "Greenhill School",
+  "name": "Greenhill School athletic fields",
+  "primary": {
+   "label": "Greenhill School",
+   "status": "3 of 4 fields open",
+   "updated": 1796663640,
+   "url": "https://statusfy.com/2149351230"
+  },
+  "state": "partial",
+  "note": "Private school fields. Open: Field 1, Field 2, Field 5.",
+  "baseNote": "Private school fields."
+ },
+ "grimes-park": {
+  "address": "500 E Wintergreen Rd, DeSoto, TX",
+  "city": "DeSoto",
+  "headline": "City of DeSoto line",
+  "name": "Grimes Park Soccer Complex",
+  "note": "No online status. Call the City of DeSoto field line at 972-230-9652.",
+  "primary": {
+   "label": "City of DeSoto",
+   "status": "Status line 972-230-9652"
+  },
+  "state": "unknown"
+ },
+ "harmon-fw": {
+  "address": "Harmon Field, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Harmon Field soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1794853520,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "open"
+ },
  "harold-patterson": {
   "address": "1000 W Bardin Rd, Arlington, TX 76017",
   "city": "Arlington",
@@ -212,6 +707,131 @@
    }
   ]
  },
+ "harrington-park": {
+  "address": "1915 S Cockrell Hill Rd, Duncanville, TX",
+  "city": "Duncanville",
+  "headline": "City of Duncanville",
+  "name": "Harrington Park soccer fields",
+  "primary": {
+   "label": "City of Duncanville",
+   "status": "Fields Closed",
+   "updated": 1796332430,
+   "url": "https://statusfy.com/2148941510/7"
+  },
+  "state": "closed",
+  "note": "Fields Rained Out"
+ },
+ "harry-s-moss-park-dallas": {
+  "address": "Harry S. Moss Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Harry S. Moss Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "high-point": {
+  "address": "High Point Park, Plano, TX",
+  "city": "Plano",
+  "headline": "City of Plano",
+  "name": "High Point Park",
+  "primary": {
+   "label": "City of Plano",
+   "status": "Closed",
+   "updated": 1794502794,
+   "url": "https://statusfy.com/9722102936/8"
+  },
+  "state": "closed",
+  "note": "The City of Plano line for all reserved city fields, not this park alone. Athletic fields reserved through the City of Plano citizen reservation program are closed for the season. Field reservations will resume in 2027 for the spring league season.",
+  "baseNote": "The City of Plano line for all reserved city fields, not this park alone."
+ },
+ "holcomb-park-dallas": {
+  "address": "Holcomb Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Holcomb Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "huffhines-park": {
+  "address": "Huffhines Park, Richardson, TX",
+  "city": "Richardson",
+  "headline": "No public feed",
+  "name": "Huffhines Park",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
+ },
+ "hulcy-park-dallas": {
+  "address": "Hulcy Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Hulcy Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "hurst-athletic": {
+  "address": "Hurst Athletic Center, Hurst, TX",
+  "city": "Hurst",
+  "headline": "Hurst United (HUSA)",
+  "name": "Hurst Athletic Center fields",
+  "primary": {
+   "label": "Hurst United (HUSA)",
+   "status": "Open",
+   "url": "https://hurstunited.com/",
+   "updated": 1793448000
+  },
+  "state": "open"
+ },
+ "hurst-community-park": {
+  "address": "Hurst Community Park, Hurst, TX",
+  "city": "Hurst",
+  "headline": "Hurst United (HUSA)",
+  "name": "Hurst Community Park",
+  "primary": {
+   "label": "Hurst United (HUSA)",
+   "status": "Open",
+   "url": "https://hurstunited.com/",
+   "updated": 1793448000
+  },
+  "state": "open"
+ },
+ "independence-park-tc": {
+  "address": "Independence Park, Trophy Club, TX",
+  "city": "Trophy Club",
+  "headline": "Trophy Club Parks",
+  "name": "Independence Park",
+  "primary": {
+   "label": "Trophy Club Parks",
+   "status": "Closed",
+   "updated": 1796318169,
+   "url": "https://statusfy.com/6822146024/2"
+  },
+  "state": "closed"
+ },
  "irving-soccer-complex": {
   "city": "Irving",
   "headline": "Irving Soccer Association",
@@ -224,6 +844,109 @@
   },
   "state": "closed",
   "address": "3585 World Cup Way, Irving, TX 75038"
+ },
+ "j-p-hawn-park-dallas": {
+  "address": "J.P. Hawn Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "J.P. Hawn Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "jack-carter": {
+  "address": "Jack Carter Park, Plano, TX",
+  "city": "Plano",
+  "headline": "City of Plano",
+  "name": "Jack Carter Park",
+  "primary": {
+   "label": "City of Plano",
+   "status": "Closed",
+   "updated": 1794502794,
+   "url": "https://statusfy.com/9722102936/8"
+  },
+  "state": "closed",
+  "note": "The City of Plano line for all reserved city fields, not this park alone. Athletic fields reserved through the City of Plano citizen reservation program are closed for the season. Field reservations will resume in 2027 for the spring league season.",
+  "baseNote": "The City of Plano line for all reserved city fields, not this park alone."
+ },
+ "jaycee-zaragoza-park-dallas": {
+  "address": "Jaycee Zaragoza Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Jaycee-Zaragoza Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "john-c-phelps-park-dallas": {
+  "address": "John C. Phelps Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "John C. Phelps Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "josey-ranch": {
+  "address": "Josey Ranch Lake, Carrollton, TX",
+  "city": "Carrollton",
+  "headline": "City of Carrollton",
+  "name": "Josey Ranch Lake Park fields",
+  "primary": {
+   "label": "City of Carrollton",
+   "status": "Open",
+   "updated": 1796841855,
+   "url": "https://statusfy.com/9726952355/6"
+  },
+  "state": "open",
+  "note": "Multi-purpose field; the city line is for Josey Ranch #7. All fields scheduled for today are playable.",
+  "baseNote": "Multi-purpose field; the city line is for Josey Ranch #7."
+ },
+ "jw-dunlop": {
+  "address": "1500 NW Green Oaks Blvd, Arlington, TX",
+  "city": "Arlington",
+  "headline": "Arlington Soccer hotline",
+  "name": "J.W. Dunlop Sports Center",
+  "note": "No online status. Call the Arlington Soccer rainout hotline at 817-522-4272.",
+  "primary": {
+   "label": "Arlington Soccer Association",
+   "status": "Rainout hotline 817-522-4272",
+   "url": "https://www.arlingtonsoccer.org/"
+  },
+  "state": "unknown"
+ },
+ "k-b-polk-park-dallas": {
+  "address": "K.B. Polk Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "K.B. Polk Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
  },
  "keller-lions": {
   "address": "532 Keller Pkwy, Keller, TX",
@@ -240,6 +963,36 @@
    "url": "https://system.gotsport.com/org_event/events/51974/fields?venue=34956"
   },
   "state": "unknown"
+ },
+ "kiest-park-dallas": {
+  "address": "Kiest Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Kiest Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "lake-highlands-park-dallas": {
+  "address": "Lake Highlands Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Lake Highlands Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
  },
  "lake-park": {
   "also": [
@@ -265,6 +1018,77 @@
   },
   "state": "open"
  },
+ "lakeland-hills-park-dallas": {
+  "address": "Lakeland Hills Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Lakeland Hills Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "lawnview-park-dallas": {
+  "address": "Lawnview Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Lawnview Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "little-elm-park": {
+  "address": "Little Elm Park, Little Elm, TX",
+  "city": "Little Elm",
+  "headline": "Little Elm Parks",
+  "name": "Little Elm Park soccer",
+  "primary": {
+   "label": "Little Elm Parks",
+   "status": "It's A Go!",
+   "updated": 1796331769,
+   "url": "https://statusfy.com/9727840999/3"
+  },
+  "state": "open",
+  "note": "Field conditions are wet - please use caution when using the field."
+ },
+ "lou-huff": {
+  "address": "Lou Huff Park, Garland, TX",
+  "city": "Garland",
+  "headline": "City of Garland",
+  "name": "Lou Huff rental field",
+  "primary": {
+   "label": "City of Garland",
+   "status": "Closed",
+   "updated": 1754326665,
+   "url": "https://statusfy.com/4692403881/11"
+  },
+  "state": "closed",
+  "note": "City rental field line.",
+  "baseNote": "City rental field line."
+ },
+ "martin-luther-king-jr-sports-center": {
+  "address": "Martin Luther King Jr. Sports Center, Arlington, TX",
+  "city": "Arlington",
+  "headline": "No public feed",
+  "name": "Martin Luther King Jr. Sports Center",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
+ },
  "meadowmere": {
   "address": "3099 Meadowmere Park, Grapevine, TX",
   "city": "Grapevine",
@@ -277,6 +1101,21 @@
    "url": "https://gssasoccer.org/fields/"
   },
   "state": "open"
+ },
+ "midway-park-euless": {
+  "address": "Midway Park, Euless, TX",
+  "city": "Euless",
+  "headline": "City of Euless",
+  "name": "Midway Park",
+  "primary": {
+   "label": "City of Euless",
+   "status": "It's A Go!",
+   "updated": 1793387032,
+   "url": "https://statusfy.com/8175005156/12"
+  },
+  "state": "open",
+  "note": "City line for practices on all sports fields at this park. All practices are a go",
+  "baseNote": "City line for practices on all sports fields at this park."
  },
  "montgomery-park": {
   "address": "Montgomery Park, Farmers Branch, TX",
@@ -307,6 +1146,60 @@
   },
   "state": "closed"
  },
+ "north-park-fw": {
+  "address": "North Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "North Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1794853172,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "open"
+ },
+ "northeast-cp-frisco": {
+  "address": "Northeast Community Park, Frisco, TX",
+  "city": "Frisco",
+  "headline": "Frisco Parks",
+  "name": "Northeast Community Park",
+  "primary": {
+   "label": "Frisco Parks",
+   "status": "Athletic Field Rentals are closed from 11/26/2026 - 2/12/2027.",
+   "updated": 1796052166,
+   "url": "https://statusfy.com/9727341411/7"
+  },
+  "state": "closed"
+ },
+ "northwest-fw": {
+  "address": "Northwest Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Northwest Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1795118212,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "open"
+ },
+ "northwood-park-dallas": {
+  "address": "Northwood Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Northwood Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "oak-grove": {
   "address": "1299 Oak Grove Loop N, Grapevine, TX",
   "city": "Grapevine",
@@ -333,6 +1226,19 @@
   },
   "state": "open"
  },
+ "philip-thompson": {
+  "address": "1701 N Holland Rd, Mansfield, TX",
+  "city": "Mansfield",
+  "headline": "Mansfield Soccer hotline",
+  "name": "Philip Thompson Soccer Complex",
+  "note": "Practice fields. Call the Mansfield Soccer field line at 817-592-6393 after 3:30 PM on practice days.",
+  "primary": {
+   "label": "Mansfield Soccer Association",
+   "status": "Status line 817-592-6393",
+   "url": "https://www.mansfieldsoccer.org/"
+  },
+  "state": "unknown"
+ },
  "railroad-park": {
   "also": [
    {
@@ -357,6 +1263,21 @@
   },
   "state": "open"
  },
+ "randall-park-dallas": {
+  "address": "Randall Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Randall Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "re-good": {
   "city": "Carrollton",
   "headline": "League",
@@ -380,6 +1301,20 @@
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
+ },
+ "rockwood-fw": {
+  "address": "Rockwood Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Rockwood Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "3 of 4 fields open",
+   "updated": 1795359721,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "partial",
+  "note": "Open: field 1, field 2, field 3."
  },
  "rolling-hills": {
   "city": "Fort Worth",
@@ -407,6 +1342,33 @@
    }
   ]
  },
+ "rosemeade": {
+  "address": "Rosemeade Park, Carrollton, TX",
+  "city": "Carrollton",
+  "headline": "City of Carrollton",
+  "name": "Rosemeade Park practice fields",
+  "primary": {
+   "label": "City of Carrollton",
+   "status": "Open",
+   "updated": 1796841904,
+   "url": "https://statusfy.com/9726952355/12"
+  },
+  "state": "open",
+  "note": "Multi-sport practice fields. All fields scheduled for today are playable.",
+  "baseNote": "Multi-sport practice fields."
+ },
+ "rowlett-community-park": {
+  "address": "8700 St Andrews Ln, Rowlett, TX",
+  "city": "Rowlett",
+  "headline": "No public feed",
+  "name": "Rowlett Community Park",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
+ },
  "russell-creek": {
   "address": "3500 McDermott Rd, Plano, TX 75025",
   "also": [
@@ -429,6 +1391,92 @@
   },
   "state": "closed"
  },
+ "samuell-garland-park-dallas": {
+  "address": "Samuell-Garland Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Samuell-Garland Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "samuell-grand-park-dallas": {
+  "address": "Samuell Grand Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Samuell-Grand Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "sargent-park-dallas": {
+  "address": "Sargent Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Sargent Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "shawnee-trail": {
+  "address": "Shawnee Trail Sports Complex, Frisco, TX",
+  "city": "Frisco",
+  "headline": "Frisco Parks",
+  "name": "Shawnee Trail Sports Complex",
+  "primary": {
+   "label": "Frisco Parks",
+   "status": "Athletic Field Rentals are closed from 11/26/2026 - 2/12/2027.",
+   "updated": 1796052166,
+   "url": "https://statusfy.com/9727341411/22"
+  },
+  "state": "closed"
+ },
+ "singing-hills-park-dallas": {
+  "address": "Singing Hills Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Singing Hills Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "skinner": {
+  "address": "920 N Holland Rd, Mansfield, TX",
+  "city": "Mansfield",
+  "headline": "Mansfield Soccer hotline",
+  "name": "Michael L. Skinner Sports Complex",
+  "note": "Home of all Mansfield Soccer games. Call the field line at 817-592-6393 after 3:30 PM on practice days.",
+  "primary": {
+   "label": "Mansfield Soccer Association",
+   "status": "Status line 817-592-6393",
+   "url": "https://www.mansfieldsoccer.org/"
+  },
+  "state": "unknown"
+ },
  "soccer-spectrum": {
   "city": "North Texas",
   "headline": "League",
@@ -444,6 +1492,21 @@
    "url": "https://statusfy.com/9723888556/14"
   },
   "state": "open"
+ },
+ "sorcey-park-dallas": {
+  "address": "Sorcey Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Sorcey Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
  },
  "southwood": {
   "city": "Roanoke",
@@ -463,6 +1526,19 @@
   },
   "state": "open"
  },
+ "sycamore-fw": {
+  "address": "Sycamore Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Sycamore Park soccer",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1795106192,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "open"
+ },
  "texas-wesleyan": {
   "address": "599 Collard St, Fort Worth, TX",
   "city": "Fort Worth",
@@ -478,6 +1554,34 @@
    "url": "https://system.gotsport.com/org_event/events/51974/fields?venue=42846"
   },
   "state": "unknown"
+ },
+ "timberglen-park-dallas": {
+  "address": "Timberglen Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Timberglen Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "toca-the-colony": {
+  "address": "TOCA Football, The Colony, TX",
+  "city": "The Colony",
+  "headline": "U90C Sports",
+  "name": "TOCA The Colony",
+  "primary": {
+   "label": "U90C Sports",
+   "status": "It's A Go!",
+   "updated": 1796761905,
+   "url": "https://statusfy.com/2143801028/1"
+  },
+  "state": "open"
  },
  "toyota-18": {
   "city": "Frisco",
@@ -528,6 +1632,19 @@
   "state": "closed",
   "address": "Trinity View Park, Irving, TX"
  },
+ "trophy-club-park": {
+  "address": "Trophy Club Park, Trophy Club, TX",
+  "city": "Trophy Club",
+  "headline": "Trophy Club Parks",
+  "name": "Trophy Club Park",
+  "primary": {
+   "label": "Trophy Club Parks",
+   "status": "Open",
+   "updated": 1796393675,
+   "url": "https://statusfy.com/6822146024/1"
+  },
+  "state": "open"
+ },
  "turner": {
   "address": "5900 Turner St, The Colony, TX 75056",
   "city": "The Colony",
@@ -540,6 +1657,33 @@
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
+ },
+ "umphress-park-dallas": {
+  "address": "Umphress Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Umphress Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "ut-arlington-fields-complex": {
+  "address": "University of Texas at Arlington, Arlington, TX",
+  "city": "Arlington",
+  "headline": "No public feed",
+  "name": "UT Arlington Fields Complex",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
  },
  "utd": {
   "address": "800 W Campbell Rd, Richardson, TX 75080",
@@ -572,6 +1716,33 @@
    "url": "https://statusfy.com/9722139229/3"
   },
   "state": "closed"
+ },
+ "valley-view-park-dallas": {
+  "address": "Valley View Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Valley View Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "vandergriff-park": {
+  "address": "Vandergriff Park, Arlington, TX",
+  "city": "Arlington",
+  "headline": "No public feed",
+  "name": "Vandergriff Park",
+  "note": "No public field status found. Check your team app or coach.",
+  "primary": {
+   "label": "No status source found",
+   "status": "No status feed"
+  },
+  "state": "unknown"
  },
  "veterans": {
   "city": "Carrollton",
@@ -614,6 +1785,91 @@
   },
   "state": "open"
  },
+ "wagon-wheel": {
+  "address": "Wagon Wheel Park, Coppell, TX",
+  "city": "Coppell",
+  "headline": "Coppell Youth Soccer hotline",
+  "name": "Wagon Wheel Park",
+  "note": "No online status. Call the Coppell Youth Soccer hotline at 972-436-8648.",
+  "primary": {
+   "label": "Coppell Youth Soccer",
+   "status": "Hotline 972-436-8648"
+  },
+  "state": "unknown"
+ },
+ "warren": {
+  "address": "Warren Sports Complex, Frisco, TX",
+  "city": "Frisco",
+  "headline": "Frisco Parks",
+  "name": "Warren Sports Complex",
+  "primary": {
+   "label": "Frisco Parks",
+   "status": "Athletic Field Rentals are closed from 11/26/2026 - 2/12/2027.",
+   "updated": 1796052166,
+   "url": "https://statusfy.com/9727341411/6"
+  },
+  "state": "closed"
+ },
+ "webb-chapel-park-dallas": {
+  "address": "Webb Chapel Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Webb Chapel Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "west-park-euless": {
+  "address": "West Park, Euless, TX",
+  "city": "Euless",
+  "headline": "City of Euless",
+  "name": "West Park",
+  "primary": {
+   "label": "City of Euless",
+   "status": "It's A Go!",
+   "updated": 1793387028,
+   "url": "https://statusfy.com/8175005156/13"
+  },
+  "state": "open",
+  "note": "City line for practices on all sports fields at this park. All practices are a go",
+  "baseNote": "City line for practices on all sports fields at this park."
+ },
+ "william-blair-park-dallas": {
+  "address": "William Blair Jr. Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "William Blair Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
+ "willie-mae-butler-park-dallas": {
+  "address": "Willie Mae Butler Park, Dallas, TX",
+  "city": "Dallas",
+  "headline": "City of Dallas",
+  "name": "Willie Mae Butler Park",
+  "note": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line. All fields are closed.",
+  "primary": {
+   "label": "City of Dallas",
+   "status": "All fields are closed.",
+   "updated": 1796769345,
+   "url": "https://statusfy.com/2146146711/1"
+  },
+  "state": "closed",
+  "baseNote": "This is the City of Dallas line for all city-reserved soccer fields, not this park alone. League games booked another way may follow a different line."
+ },
  "winters-park": {
   "city": "Garland",
   "headline": "League",
@@ -627,6 +1883,32 @@
    "status": "It's A Go!",
    "updated": 1793991003,
    "url": "https://statusfy.com/9723888556/7"
+  },
+  "state": "open"
+ },
+ "z-boaz-fw": {
+  "address": "Z Boaz Park, Fort Worth, TX",
+  "city": "Fort Worth",
+  "headline": "City of Fort Worth",
+  "name": "Z. Boaz Park",
+  "primary": {
+   "label": "City of Fort Worth",
+   "status": "All fields open",
+   "updated": 1795457866,
+   "url": "https://statusfy.com/8176726714"
+  },
+  "state": "open"
+ },
+ "z-plex": {
+  "address": "Z-Plex, Plano, TX",
+  "city": "Plano",
+  "headline": "U90C Sports",
+  "name": "Z-Plex Sports Village",
+  "primary": {
+   "label": "U90C Sports",
+   "status": "It's A Go!",
+   "updated": 1796761908,
+   "url": "https://statusfy.com/2143801028/9"
   },
   "state": "open"
  }
