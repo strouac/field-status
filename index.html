@@ -27,17 +27,25 @@ a{color:inherit}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;position:relative;z-index:1}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
 .brand i{width:28px;height:28px;border-radius:8px;background:linear-gradient(145deg,#30d158,#248a3d);display:grid;place-items:center}
-.heroin{position:relative;z-index:1;padding:clamp(24px,5vw,52px) 0 clamp(26px,4vw,40px)}
+.heroin{position:relative;z-index:1;padding:clamp(12px,3vw,32px) 0 clamp(26px,4vw,40px)}
 .live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:14px}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--open)}
 .pulse.bad{background:var(--part)}
-h1{font-family:var(--disp);font-weight:700;letter-spacing:-.025em;font-size:clamp(32px,5.4vw,54px);line-height:1.06;margin:0 0 10px;max-width:18ch;text-wrap:balance}
-.lede{color:var(--mute);font-size:17px;max-width:62ch;margin:0 0 24px}
-.meter{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--line);gap:3px}
-.meter span{height:100%;border-radius:99px;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
-.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:14px;color:var(--mute)}
-.legend b{font:700 22px/1 var(--disp);letter-spacing:-.02em;color:var(--ink);margin-right:6px}
-.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:2px}
+h1{font-family:var(--disp);font-weight:700;letter-spacing:-.025em;font-size:clamp(34px,5.4vw,56px);line-height:1.06;margin:0 0 18px;text-wrap:balance;display:flex;align-items:center;gap:.28em}
+h1 .ic{display:inline-grid;place-items:center;width:1em;height:1em;border-radius:50%;background:var(--c);color:light-dark(#fff,#1c1c1e);flex:none}
+h1 .ic svg{width:.6em;height:.6em}
+.lede{color:var(--mute);font-size:15px;margin:18px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.legend span{display:inline-flex;align-items:baseline;gap:8px;padding:8px 16px 9px;border-radius:99px;background:color-mix(in srgb,var(--c) 12%,transparent);color:var(--c);font-weight:600;font-size:15px}
+.legend b{font:700 28px/1 var(--disp);letter-spacing:-.02em}
+.board{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.fld{display:flex;align-items:center;gap:12px;text-align:left;font:600 15px/1.25 var(--sans);color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-height:64px;cursor:pointer}
+.fld:hover{border-color:var(--line2)}
+.fld .ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:light-dark(#fff,#1c1c1e)}
+.fld small{display:block;font-size:13px;font-weight:600;color:var(--c);margin-top:2px}
+.fld.s-closed,.fld.s-partial{background:color-mix(in srgb,var(--c) 10%,var(--bg2));border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+.fld.s-unknown .ic{background:var(--soft);color:var(--mute)}
+.v.flash{outline:3px solid var(--c);outline-offset:3px}
 /* weather */
 .wx{margin-top:-1px;padding-top:22px}
 .storm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start;border-radius:18px;padding:16px 18px;margin-bottom:14px;background:color-mix(in srgb,var(--c) 12%,var(--bg2));border:1px solid color-mix(in srgb,var(--c) 40%,var(--line));--c:var(--part)}
@@ -67,7 +75,7 @@ h1{font-family:var(--disp);font-weight:700;letter-spacing:-.025em;font-size:clam
 .search{position:relative;flex:1 1 220px;max-width:320px}
 .search svg{position:absolute;left:14px;top:50%;translate:0 -50%;color:var(--mute)}
 #q{width:100%;font:16px var(--sans);min-height:48px;padding:0 14px 0 42px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
-button:focus-visible,#q:focus-visible,a:focus-visible{outline:2px solid var(--open);outline-offset:2px}
+button:focus-visible,#q:focus-visible,a:focus-visible,.fld:focus-visible{outline:2px solid var(--open);outline-offset:2px}
 .meta{font-size:14px;color:var(--mute);margin:8px 0 16px}
 /* venue tiles */
 .grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);padding-bottom:40px}
@@ -104,7 +112,7 @@ h2{font:600 20px/1.2 var(--disp);letter-spacing:-.015em;margin:0}
 .suggest .go{background:var(--open);color:light-dark(#fff,#0b1a10);border-color:transparent;min-height:44px;padding:0 18px}
 .suggest .go:hover{filter:brightness(1.08);background:var(--open)}
 .card .tel{font:700 17px var(--sans);white-space:nowrap;display:block;margin:4px 0}
-@media(max-width:600px){.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
+@media(max-width:600px){.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.fld{gap:9px;padding:10px;font-size:14px;min-height:58px}.fld .ic{width:28px;height:28px}.fld .ic svg{width:15px;height:15px}.legend span{padding:6px 12px 7px}.legend b{font-size:22px}.bar{flex-direction:column;align-items:stretch}.search{max-width:none}.seg button{flex:1;padding:0 8px}}
 @media(prefers-reduced-motion:no-preference){.pulse{animation:p 2s infinite}@keyframes p{0%{box-shadow:0 0 0 0 rgba(48,209,88,.5)}70%,100%{box-shadow:0 0 0 10px rgba(48,209,88,0)}}}
 </style>
 </head>
@@ -117,9 +125,9 @@ h2{font:600 20px/1.2 var(--disp);letter-spacing:-.015em;margin:0}
 <div class="heroin">
 <div class="live"><span class="pulse" id="pulse"></span><span id="live">Loading statuses…</span></div>
 <h1 class="disp" id="verdict">Checking your fields…</h1>
-<p class="lede" id="lede">Live status from the league and city rainout lines for every North Texas venue our teams play at.</p>
-<div class="meter" id="meter" role="img" aria-label="Status of your fields"></div>
 <div class="legend" id="legend"></div>
+<div class="board" id="board" aria-label="Your fields at a glance"></div>
+<p class="lede" id="lede"></p>
 </div>
 </div>
 </header>
@@ -182,12 +190,15 @@ const st=v=>LABEL[v.state]?v.state:"unknown";
 const order={closed:0,partial:1,unknown:2,open:3};
 const STAR='<svg width="22" height="22" viewBox="0 0 24 24" fill="F" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
 const PIN='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+const ICON={open:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',closed:'<path d="M7 7l10 10M17 7L7 17"/>',partial:'<path d="M12 6v7.5M12 18v.5"/>',unknown:'<path d="M9.2 9a2.9 2.9 0 115 2c-1.2.9-2.2 1.5-2.2 3M12 18.2v.3"/>'};
+const ic=k=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
+const short=n=>String(n||"").replace(/\s*\(.*?\)/g,"").replace(/\s+soccer (complex|fields?)$/i,"").trim();
 const BOLT='<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>';
 function srcRow(s){if(!s)return"";const u=safeUrl(s.url);const ms=toMs(s.updated);const old=ms&&Date.now()-ms>7*864e5;
  return `<li><span class="lab">${u?`<a href="${esc(u)}">${esc(s.label)}</a>`:esc(s.label)}</span><span class="st">${esc(s.status)}</span>${ms?`<time title="Posted ${esc(fmt(s.updated))}" class="${old?"stale":""}">${esc(ago(s.updated))}</time>`:""}</li>`}
 function card(v){const s=st(v);const on=mine.has(v.id);
  const map=v.address?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.address)}`:"";
- return `<article class="v s-${s}"><div class="vh"><span class="badge s-${s}"><i></i>${LABEL[s]}</span>
+ return `<article class="v s-${s}" id="v-${esc(v.id)}"><div class="vh"><span class="badge s-${s}"><i></i>${LABEL[s]}</span>
  <div class="nm"><h2>${esc(v.name)}</h2><div class="city">${esc(v.city||"")}${v.headline?" · "+esc(v.headline):""}</div>${Array.isArray(v.leagues)&&v.leagues.length?`<div class="tags">${v.leagues.map(l=>`<span>${esc(l)}</span>`).join("")}</div>`:""}</div>
  <button class="star" data-id="${esc(v.id)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} My fields">${STAR.replace("F",on?"currentColor":"none")}</button></div>
  ${v.note?`<p class="note">${esc(v.note)}</p>`:""}
@@ -214,11 +225,12 @@ function hero(){
  const pool=venues.filter(v=>mine.has(v.id));const set=pool.length?pool:venues;const n=set.length;
  const c={open:0,closed:0,partial:0,unknown:0};set.forEach(v=>c[st(v)]++);
  const bad=c.closed+c.partial;const who=pool.length?"your":"tracked";
- $("verdict").textContent=!loaded?"Checking your fields…":!n?"No venues yet.":bad?`${bad} of ${who} ${n} fields ${bad===1?"is":"are"} closed or limited.`:`All clear. No closures on ${who} fields.`;
- if(loaded)$("lede").textContent=`${c.open} open${c.unknown?`, ${c.unknown} with no live feed`:""}. The league posts today's changes by ${nextPost()}; if it posts nothing new, fields are open.`;
- $("meter").innerHTML=n?["closed","partial","open","unknown"].filter(k=>c[k]).map(k=>`<span style="flex-grow:${c[k]};background:${VAR[k]}"></span>`).join(""):"";
- $("meter").setAttribute("aria-label",`${c.open} open, ${c.closed} closed, ${c.partial} limited, ${c.unknown} no feed`);
- $("legend").innerHTML=n?["open","closed","partial","unknown"].filter(k=>c[k]||k==="open"||k==="closed").map(k=>`<span><i style="background:${VAR[k]}"></i><b>${c[k]}</b>${LABEL[k].toLowerCase()}</span>`).join(""):"";
+  const vk=c.closed?"closed":c.partial?"partial":"open";
+ const vt=!loaded?"Checking your fields…":!n?"No venues yet.":c.closed?`${c.closed} ${c.closed===1?"field":"fields"} closed`:c.partial?`${c.partial} ${c.partial===1?"field":"fields"} limited`:"All fields open";
+ $("verdict").innerHTML=loaded&&n?`<span class="ic" style="--c:${VAR[vk]}">${ic(vk)}</span>${esc(vt)}`:esc(vt);
+ $("legend").innerHTML=loaded&&n?["open","closed","partial","unknown"].filter(k=>c[k]).map(k=>`<span style="--c:${VAR[k]}"><b>${c[k]}</b>${LABEL[k].toLowerCase()}</span>`).join(""):"";
+ $("board").innerHTML=loaded?[...set].sort((a,b)=>order[st(a)]-order[st(b)]||String(a.name).localeCompare(b.name)).map(v=>{const k=st(v);return `<button type="button" class="fld s-${k}" data-id="${esc(v.id)}" style="--c:${VAR[k]}"><span class="ic">${ic(k)}</span><span>${esc(short(v.name))}<small>${LABEL[k]}</small></span></button>`}).join(""):"";
+ if(loaded)$("lede").textContent=`No new league post by ${nextPost()} today means fields are open.${pool.length?"":" Star venues below to make this your list."}`;
  if(run){$("live").textContent=`Checked ${ago(run.at)}${run.ok===false?" · last check had a problem, statuses may be out of date":""}`;$("pulse").classList.toggle("bad",run.ok===false)}
 }
 function render(){
@@ -232,6 +244,10 @@ function render(){
 }
 document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;$("q").value="";save();render()});
 $("q").addEventListener("input",render);
+$("board").addEventListener("click",e=>{const b=e.target.closest(".fld");if(!b)return;let el=document.getElementById("v-"+b.dataset.id);
+ if(!el){filter="all";$("q").value="";save();render();el=document.getElementById("v-"+b.dataset.id)}
+ if(!el)return;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});
+ el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)});
 $("list").addEventListener("click",e=>{const b=e.target.closest(".star");if(!b)return;const id=b.dataset.id;mine.has(id)?mine.delete(id):mine.add(id);save();render()});
 setInterval(render,60000);
 async function load(){
