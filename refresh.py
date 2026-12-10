@@ -58,7 +58,9 @@ def classify(text, cls=""):
         return "closed"
     if re.search(r"open|it's a go|let's play|play on", t):
         return "open"
-    return {"1": "open", "3": "closed", "2": "partial"}.get(cls, "unknown")
+    # Statusfy colors: 1 green, 2 yellow, 3 red, 4 blue (custom/informational,
+    # so send parents to the message rather than call it open).
+    return {"1": "open", "2": "partial", "3": "closed", "4": "partial"}.get(cls, "unknown")
 
 
 def summarize(rows, exts, label_n):

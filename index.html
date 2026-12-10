@@ -186,6 +186,8 @@ h2{font:600 20px/1.2 var(--disp);letter-spacing:-.015em;margin:0}
 </main>
 <script>
 {
+// Statusfy text/email/app alerts link per field. Off until the site is ready for parents.
+const SHOW_ALERTS=false;
 const DEFAULT_MINE=["dallas-soccer-park","victory-fields","southwood","railroad-park","oak-grove","meadowmere","utd","russell-creek","toyota-18","toyota-turf"];
 const LABEL={open:"Open",closed:"Closed",partial:"Limited",unknown:"No feed"};
 const VAR={open:"var(--open)",closed:"var(--closed)",partial:"var(--part)",unknown:"var(--unk)"};
@@ -207,17 +209,19 @@ const PIN='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="c
 const ICON={open:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',closed:'<path d="M7 7l10 10M17 7L7 17"/>',partial:'<path d="M12 6v7.5M12 18v.5"/>',unknown:'<path d="M9.2 9a2.9 2.9 0 115 2c-1.2.9-2.2 1.5-2.2 3M12 18.2v.3"/>'};
 const ic=k=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
 const short=n=>String(n||"").replace(/\s*\(.*?\)/g,"").replace(/\s+soccer (complex|fields?)$/i,"").trim();
+const BELL='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/></svg>';
 const BOLT='<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>';
 function srcRow(s){if(!s)return"";const u=safeUrl(s.url);const ms=toMs(s.updated);const old=ms&&Date.now()-ms>7*864e5;
  return `<li><span class="lab">${u?`<a href="${esc(u)}">${esc(s.label)}</a>`:esc(s.label)}</span><span class="st">${esc(s.status)}</span>${ms?`<time title="Posted ${esc(fmt(s.updated))}" class="${old?"stale":""}">${esc(ago(s.updated))}</time>`:""}</li>`}
 function card(v){const s=st(v);const on=mine.has(v.id);
  const map=v.address?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.address)}`:"";
+ const alert=SHOW_ALERTS?[v.primary,...(Array.isArray(v.also)?v.also:[])].map(x=>safeUrl(x&&x.url)).find(u=>/^https:\/\/statusfy\.com\/\d+/.test(u))||"":"";
  return `<article class="v s-${s}" id="v-${esc(v.id)}"><div class="vh"><span class="badge s-${s}"><i></i>${LABEL[s]}</span>
  <div class="nm"><h2>${esc(v.name)}</h2><div class="city">${esc(v.city||"")}${v.headline?" · "+esc(v.headline):""}</div>${Array.isArray(v.leagues)&&v.leagues.length?`<div class="tags">${v.leagues.map(l=>`<span>${esc(l)}</span>`).join("")}</div>`:""}</div>
  <button class="star" data-id="${esc(v.id)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} My fields">${STAR.replace("F",on?"currentColor":"none")}</button></div>
  ${v.note?`<p class="note">${esc(v.note)}</p>`:""}
  <ul class="src">${srcRow(v.primary)}${(Array.isArray(v.also)?v.also:[]).map(srcRow).join("")}</ul>
- ${v.address?`<div class="foot"><a class="btn" href="${esc(map)}">${PIN}Directions</a><span>${esc(v.address)}</span></div>`:""}
+ ${v.address||alert?`<div class="foot">${v.address?`<a class="btn" href="${esc(map)}">${PIN}Directions</a>`:""}${alert?`<a class="btn" href="${esc(alert)}" target="_blank" rel="noopener">${BELL}Get alerts</a>`:""}${v.address?`<span>${esc(v.address)}</span>`:""}</div>`:""}
  </article>`}
 function nextPost(){const d=new Date().getDay();return d===6?"7:00 AM":d===0?"8:00 AM":"2:00 PM"}
 const WXC={sun:"#ff9f0a",cloud:"light-dark(#aeb4bd,#8e9299)",cloud2:"light-dark(#d4d8de,#6c7078)",drop:"var(--wet)",bolt:"#ffcc00",moon:"light-dark(#8e8ce6,#c7c6ff)"};
