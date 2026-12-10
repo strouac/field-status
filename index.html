@@ -35,6 +35,7 @@ a{color:inherit}
 h1{font-family:var(--disp);font-weight:600;letter-spacing:-.022em;font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0;text-wrap:balance}
 h1 .dot{display:inline-block;width:.36em;height:.36em;border-radius:50%;background:var(--c);vertical-align:.18em;margin-right:.4em;box-shadow:0 0 0 .14em color-mix(in srgb,var(--c) 22%,transparent)}
 .sub{font-size:17px;color:var(--mute);margin:6px 0 20px}
+.nolive{grid-column:1/-1;font-size:15px;font-weight:600;color:var(--mute);margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)}
 .lede{color:var(--mute);font-size:15px;margin:18px 0 0}
 .disc{display:flex;gap:10px;align-items:flex-start;margin:12px 0 0;padding:12px 14px;border-radius:14px;background:var(--soft);font-size:15px;line-height:1.4;max-width:62ch}
 .disc svg{flex:none;color:var(--part);margin-top:1px}
@@ -203,7 +204,7 @@ function ago(t){const ms=toMs(t);if(!ms)return"";const m=Math.round((Date.now()-
  if(m<1)return"just now";if(m<60)return m+" min ago";const h=Math.round(m/60);if(h<24)return h+" hr ago";const d=Math.round(h/24);return d+(d===1?" day ago":" days ago")}
 const fmt=t=>{const ms=toMs(t);return ms?new Date(ms).toLocaleString([],{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}):""};
 const st=v=>LABEL[v.state]?v.state:"unknown";
-const order={closed:0,partial:1,unknown:2,open:3};
+const order={closed:0,partial:1,open:2,unknown:3};
 const STAR='<svg width="22" height="22" viewBox="0 0 24 24" fill="F" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
 const PIN='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
 const ICON={open:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',closed:'<path d="M7 7l10 10M17 7L7 17"/>',partial:'<path d="M12 6v7.5M12 18v.5"/>',unknown:'<path d="M9.2 9a2.9 2.9 0 115 2c-1.2.9-2.2 1.5-2.2 3M12 18.2v.3"/>'};
@@ -300,7 +301,8 @@ function render(){
  const q=$("q").value.trim().toLowerCase();
  let rows=q?venues.filter(v=>(v.name+" "+(v.city||"")).toLowerCase().includes(q)):venues.filter(v=>filter==="all"||(filter==="mine"?mine.has(v.id):filter==="dpl"?(Array.isArray(v.leagues)&&v.leagues.includes("DPL")):(v.state==="closed"||v.state==="partial")));
  rows.sort((a,b)=>order[st(a)]-order[st(b)]||String(a.name).localeCompare(b.name));
- $("list").innerHTML=rows.length?rows.map(card).join(""):`<div class="empty">${!loaded?"Loading venues…":!venues.length?"No statuses have been posted yet.":q?"No venue matches that search.":filter==="dpl"?"No DPL venues found.":filter==="mine"?"No venues in My fields yet. Open All venues and tap the star on the fields you use.":"Nothing is closed or limited right now."}</div>`;
+ const nf=rows.findIndex(v=>st(v)==="unknown");
+ $("list").innerHTML=rows.length?rows.map((v,i)=>(i===nf&&i>0?`<h3 class="nolive">No live status: check your team app</h3>`:"")+card(v)).join(""):`<div class="empty">${!loaded?"Loading venues…":!venues.length?"No statuses have been posted yet.":q?"No venue matches that search.":filter==="dpl"?"No DPL venues found.":filter==="mine"?"No venues in My fields yet. Open All venues and tap the star on the fields you use.":"Nothing is closed or limited right now."}</div>`;
  $("meta").textContent=loaded?`${rows.length} ${rows.length===1?"venue":"venues"}${run?` · last checked ${fmt(run.at)}`:""}`:"";
  hero();weather();
 }
