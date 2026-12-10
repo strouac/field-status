@@ -139,30 +139,6 @@
   },
   "state": "unknown"
  },
- "harold-bacchus": {
-  "city": "Frisco",
-  "headline": "League",
-  "leagues": [
-   "ECNL RL",
-   "Pre-ECNL"
-  ],
-  "name": "Harold Bacchus Park",
-  "primary": {
-   "label": "Texas Club Soccer",
-   "status": "Open",
-   "updated": 1793991001,
-   "url": "https://statusfy.com/9723888556/12"
-  },
-  "state": "open",
-  "also": [
-   {
-    "label": "Frisco Parks, rectangle fields",
-    "status": "Athletic Field Rentals are closed from 11/26/2026 - 2/12/2027.",
-    "updated": 1796052166,
-    "url": "https://statusfy.com/9727341411/2"
-   }
-  ]
- },
  "harold-patterson": {
   "address": "1000 W Bardin Rd, Arlington, TX 76017",
   "city": "Arlington",

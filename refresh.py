@@ -15,14 +15,13 @@ UA_WEB = "Mozilla/5.0"
 UA_NWS = "field-status-board (personal)"
 FEEDS = {"tcsl": "9723888556", "dallas": "2146146711", "lewisville": "9723300066",
          "plano": "9722102936", "mckinney": "4692536897", "carrollton": "9726952355",
-         "frisco": "9727341411", "fortworth": "8176726714", "cedarhill": "9722139229"}
+         "fortworth": "8176726714", "cedarhill": "9722139229"}
 # City lines shown under a league field: venue -> (feed, ext, label)
 CITY_LINES = {"re-good": ("carrollton", 5, "City of Carrollton"),
-              "veterans": ("carrollton", 4, "City of Carrollton"),
-              "harold-bacchus": ("frisco", 2, "Frisco Parks, rectangle fields")}
+              "veterans": ("carrollton", 4, "City of Carrollton")}
 TCSL_IDS = {1: "athlete-factory", 2: "victory-fields", 3: "dallas-soccer-park", 4: "railroad-park",
             5: "southwood", 6: "fairview", 7: "winters-park", 8: "re-good", 9: "veterans",
-            10: "lake-park", 11: "toyota-18", 12: "harold-bacchus", 14: "soccer-spectrum",
+            10: "lake-park", 11: "toyota-18", 14: "soccer-spectrum",
             15: "field-house", 16: "toyota-turf", 17: "rolling-hills"}
 STATIC_NOTES = {"dallas-soccer-park", "russell-creek", "craig-ranch"}
 
