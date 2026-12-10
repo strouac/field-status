@@ -155,6 +155,20 @@
   },
   "state": "open"
  },
+ "harold-patterson": {
+  "address": "1000 W Bardin Rd, Arlington, TX 76017",
+  "city": "Arlington",
+  "headline": "No public feed",
+  "leagues": [],
+  "name": "Harold Patterson Sports Center",
+  "note": "The City of Arlington doesn't post field closures online. Check your team app or coach, or call Arlington Parks athletic fields at 817-459-5473.",
+  "primary": {
+   "label": "City of Arlington park page",
+   "status": "No status feed",
+   "url": "https://www.arlingtontx.gov/Parks-Places/Parks-Trails/Park-Finder/Harold-Patterson-Sports-Center"
+  },
+  "state": "unknown"
+ },
  "keller-lions": {
   "address": "532 Keller Pkwy, Keller, TX",
   "city": "Keller",
