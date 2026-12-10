@@ -15,7 +15,8 @@ UA_WEB = "Mozilla/5.0"
 UA_NWS = "field-status-board (personal)"
 FEEDS = {"tcsl": "9723888556", "dallas": "2146146711", "lewisville": "9723300066",
          "plano": "9722102936", "mckinney": "4692536897", "carrollton": "9726952355",
-         "fortworth": "8176726714", "cedarhill": "9722139229"}
+         "fortworth": "8176726714", "cedarhill": "9722139229",
+         "grandprairie": "4694055505"}
 # City lines shown under a league field: venue -> (feed, ext, label)
 CITY_LINES = {"re-good": ("carrollton", 5, "City of Carrollton"),
               "veterans": ("carrollton", 4, "City of Carrollton")}
@@ -187,12 +188,16 @@ def main():
                                                 "updated": max(r["updated"] for r in fields),
                                                 "url": f"https://statusfy.com/{FEEDS['fortworth']}"}]
 
-    if "cedarhill" in feeds and 3 in feeds["cedarhill"]:
-        r = feeds["cedarhill"][3]
-        v = venues["valley-ridge"]
-        v.update(headline="City of Cedar Hill", state=classify(r["status"], r["cls"]))
-        v["primary"] = {"label": "City of Cedar Hill", "status": line_text(r), "updated": r["updated"],
-                        "url": f"https://statusfy.com/{FEEDS['cedarhill']}/3"}
+    # Fields whose main status is a city line: venue -> (feed, ext, label)
+    for vid, (feed, ext, label) in {"valley-ridge": ("cedarhill", 3, "City of Cedar Hill"),
+                                    "mountain-creek": ("grandprairie", 1, "City of Grand Prairie")}.items():
+        r = feeds.get(feed, {}).get(ext)
+        if not r or vid not in venues:
+            continue
+        v = venues[vid]
+        v.update(headline=label, state=classify(r["status"], r["cls"]))
+        v["primary"] = {"label": label, "status": line_text(r), "updated": r["updated"],
+                        "url": f"https://statusfy.com/{FEEDS[feed]}/{ext}"}
         v.pop("note", None)
 
     # GSSA blocks curl; values come from an optional file written after a WebFetch.

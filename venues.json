@@ -215,6 +215,20 @@
   },
   "state": "open"
  },
+ "mountain-creek": {
+  "address": "3800 S Belt Line Rd, Grand Prairie, TX",
+  "city": "Grand Prairie",
+  "headline": "City of Grand Prairie",
+  "leagues": [],
+  "name": "Mountain Creek Soccer Complex",
+  "primary": {
+   "label": "City of Grand Prairie",
+   "status": "Closed",
+   "updated": 1796331545,
+   "url": "https://statusfy.com/4694055505/1"
+  },
+  "state": "closed"
+ },
  "oak-grove": {
   "address": "1299 Oak Grove Loop N, Grapevine, TX",
   "city": "Grapevine",
