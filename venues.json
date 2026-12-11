@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields open",
-   "updated": 1796850009,
+   "updated": 1796942381,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "open"
@@ -318,11 +318,10 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1796849342,
+   "updated": 1796937508,
    "url": "https://statusfy.com/4692144255/7"
   },
-  "state": "closed",
-  "note": "All Fields are closed for maintenance."
+  "state": "closed"
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -461,12 +460,13 @@
   "name": "Eastfield Soccer Complex",
   "primary": {
    "label": "City of Mesquite",
-   "status": "All fields closed",
-   "updated": 1796850009,
+   "status": "2 of 24 fields open",
+   "updated": 1796942381,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
-  "state": "closed",
-  "address": "Eastfield Soccer Complex, Mesquite, TX"
+  "state": "partial",
+  "address": "Eastfield Soccer Complex, Mesquite, TX",
+  "note": "Open: field 1, field 5."
  },
  "eastglen": {
   "city": "Mesquite",
@@ -475,7 +475,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1796850009,
+   "updated": 1796942381,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -913,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1796841855,
+   "updated": 1796928450,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1796841848,
+    "updated": 1796928445,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,7 +1350,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1796841904,
+   "updated": 1796928486,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1763,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1796841841,
+    "updated": 1796928439,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
