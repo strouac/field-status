@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields open",
-   "updated": 1796942381,
+   "updated": 1797021983,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "open"
@@ -302,12 +302,12 @@
   "name": "Carpenter Park",
   "primary": {
    "label": "City of Plano",
-   "status": "Closed",
-   "updated": 1796317525,
+   "status": "Open",
+   "updated": 1797006286,
    "url": "https://statusfy.com/9722102936/14"
   },
-  "state": "closed",
-  "note": "City line for free play on the synthetic fields. Community Free Play at Carpenter Park Synthetic Fields is closed for the current athletic season. Holiday Free Play will occur December 21-23 and 28-30 from 4pm-8pm.",
+  "state": "open",
+  "note": "City line for free play on the synthetic fields. Community Free Play at Carpenter Park Synthetic Fields A-D is open from 5pm to 9pm on Wednesdays for the current athletic season, weather permitting. Holiday Free Play at Carpenter Park Synthetic Fields A-D is open from 4pm-8pm on 12/21, 12/22, 12/28, 12/29.",
   "baseNote": "City line for free play on the synthetic fields."
  },
  "celebration-park": {
@@ -318,7 +318,7 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1796937508,
+   "updated": 1797022183,
    "url": "https://statusfy.com/4692144255/7"
   },
   "state": "closed"
@@ -461,7 +461,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "2 of 24 fields open",
-   "updated": 1796942381,
+   "updated": 1797021983,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "partial",
@@ -475,7 +475,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1796942381,
+   "updated": 1797021983,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -913,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1796928450,
+   "updated": 1796998022,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1796928445,
+    "updated": 1796998015,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,7 +1350,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1796928486,
+   "updated": 1796998066,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1578,7 +1578,7 @@
   "primary": {
    "label": "U90C Sports",
    "status": "It's A Go!",
-   "updated": 1796761905,
+   "updated": 1797015559,
    "url": "https://statusfy.com/2143801028/1"
   },
   "state": "open"
@@ -1763,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1796928439,
+    "updated": 1796998007,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
@@ -1907,7 +1907,7 @@
   "primary": {
    "label": "U90C Sports",
    "status": "It's A Go!",
-   "updated": 1796761908,
+   "updated": 1797015564,
    "url": "https://statusfy.com/2143801028/9"
   },
   "state": "open"
