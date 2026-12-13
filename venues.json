@@ -318,10 +318,11 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797022183,
+   "updated": 1797081914,
    "url": "https://statusfy.com/4692144255/7"
   },
-  "state": "closed"
+  "state": "closed",
+  "note": "All fields are closed"
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -913,7 +914,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1796998022,
+   "updated": 1797082707,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1298,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1796998015,
+    "updated": 1797082695,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,7 +1351,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1796998066,
+   "updated": 1797082779,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1763,7 +1764,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1796998007,
+    "updated": 1797082686,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
