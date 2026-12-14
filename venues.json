@@ -207,12 +207,12 @@
   "name": "Bob Eden Park",
   "primary": {
    "label": "City of Euless",
-   "status": "It's A Go!",
-   "updated": 1793387024,
+   "status": "Canceled",
+   "updated": 1797197588,
    "url": "https://statusfy.com/8175005156/14"
   },
-  "state": "open",
-  "note": "City line for practices on all sports fields at this park. All practices are a go",
+  "state": "closed",
+  "note": "City line for practices on all sports fields at this park. All practices have been cancelled due to weather",
   "baseNote": "City line for practices on all sports fields at this park."
  },
  "bob-jones-park": {
@@ -914,7 +914,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797082707,
+   "updated": 1797170747,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1110,12 +1110,12 @@
   "name": "Midway Park",
   "primary": {
    "label": "City of Euless",
-   "status": "It's A Go!",
-   "updated": 1793387032,
+   "status": "Canceled",
+   "updated": 1797197575,
    "url": "https://statusfy.com/8175005156/12"
   },
-  "state": "open",
-  "note": "City line for practices on all sports fields at this park. All practices are a go",
+  "state": "closed",
+  "note": "City line for practices on all sports fields at this park. All practices have been cancelled due to weather",
   "baseNote": "City line for practices on all sports fields at this park."
  },
  "montgomery-park": {
@@ -1298,7 +1298,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797082695,
+    "updated": 1797170726,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1351,7 +1351,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797082779,
+   "updated": 1797170845,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1578,11 +1578,11 @@
   "name": "TOCA The Colony",
   "primary": {
    "label": "U90C Sports",
-   "status": "It's A Go!",
-   "updated": 1797015559,
+   "status": "Canceled",
+   "updated": 1797201397,
    "url": "https://statusfy.com/2143801028/1"
   },
-  "state": "open"
+  "state": "closed"
  },
  "toyota-18": {
   "city": "Frisco",
@@ -1764,7 +1764,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797082686,
+    "updated": 1797170716,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
@@ -1833,12 +1833,12 @@
   "name": "West Park",
   "primary": {
    "label": "City of Euless",
-   "status": "It's A Go!",
-   "updated": 1793387028,
+   "status": "Canceled",
+   "updated": 1797197562,
    "url": "https://statusfy.com/8175005156/13"
   },
-  "state": "open",
-  "note": "City line for practices on all sports fields at this park. All practices are a go",
+  "state": "closed",
+  "note": "City line for practices on all sports fields at this park. All practices have been cancelled due to weather",
   "baseNote": "City line for practices on all sports fields at this park."
  },
  "william-blair-park-dallas": {
@@ -1907,10 +1907,10 @@
   "name": "Z-Plex Sports Village",
   "primary": {
    "label": "U90C Sports",
-   "status": "It's A Go!",
-   "updated": 1797015564,
+   "status": "Canceled",
+   "updated": 1797201402,
    "url": "https://statusfy.com/2143801028/9"
   },
-  "state": "open"
+  "state": "closed"
  }
 }
