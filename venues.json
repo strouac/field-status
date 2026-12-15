@@ -93,7 +93,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1796850845,
+   "updated": 1797280639,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -207,12 +207,12 @@
   "name": "Bob Eden Park",
   "primary": {
    "label": "City of Euless",
-   "status": "Canceled",
-   "updated": 1797197588,
+   "status": "It's A Go!",
+   "updated": 1797285455,
    "url": "https://statusfy.com/8175005156/14"
   },
-  "state": "closed",
-  "note": "City line for practices on all sports fields at this park. All practices have been cancelled due to weather",
+  "state": "open",
+  "note": "City line for practices on all sports fields at this park. Practices are a go but there may be some muddy and wet spots. Please be careful",
   "baseNote": "City line for practices on all sports fields at this park."
  },
  "bob-jones-park": {
@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields open",
-   "updated": 1797021983,
+   "updated": 1797286098,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "open"
@@ -275,7 +275,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1796850845,
+   "updated": 1797280639,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -318,11 +318,10 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797163921,
+   "updated": 1797282331,
    "url": "https://statusfy.com/4692144255/7"
   },
-  "state": "closed",
-  "note": "All fields are closed for maintenance"
+  "state": "closed"
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -332,11 +331,11 @@
   "primary": {
    "label": "City of White Settlement",
    "status": "It's A Go!",
-   "updated": 1796829027,
+   "updated": 1797262928,
    "url": "https://statusfy.com/8178807868/4"
   },
   "state": "open",
-  "note": "All games and/or practices scheduled for 12.09.26 will be played as scheduled."
+  "note": "All games and/or practices scheduled for 12.14.26 will be played as scheduled."
  },
  "chisholm-trail-fw": {
   "address": "Chisholm Trail Park, Fort Worth, TX",
@@ -462,7 +461,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "2 of 24 fields open",
-   "updated": 1797021983,
+   "updated": 1797286098,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "partial",
@@ -476,7 +475,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797021983,
+   "updated": 1797286098,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -653,7 +652,7 @@
   "primary": {
    "label": "Greenhill School",
    "status": "3 of 4 fields open",
-   "updated": 1796663640,
+   "updated": 1797261699,
    "url": "https://statusfy.com/2149351230"
   },
   "state": "partial",
@@ -914,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797170747,
+   "updated": 1797274046,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1110,12 +1109,12 @@
   "name": "Midway Park",
   "primary": {
    "label": "City of Euless",
-   "status": "Canceled",
-   "updated": 1797197575,
+   "status": "It's A Go!",
+   "updated": 1797285442,
    "url": "https://statusfy.com/8175005156/12"
   },
-  "state": "closed",
-  "note": "City line for practices on all sports fields at this park. All practices have been cancelled due to weather",
+  "state": "open",
+  "note": "City line for practices on all sports fields at this park. Practices are a go but there may be some muddy and wet spots. Please be careful",
   "baseNote": "City line for practices on all sports fields at this park."
  },
  "montgomery-park": {
@@ -1298,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797170726,
+    "updated": 1797274041,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1351,7 +1350,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797170845,
+   "updated": 1797274080,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1654,7 +1653,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1796850845,
+   "updated": 1797280639,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -1764,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797170716,
+    "updated": 1797274036,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
@@ -1833,12 +1832,12 @@
   "name": "West Park",
   "primary": {
    "label": "City of Euless",
-   "status": "Canceled",
-   "updated": 1797197562,
+   "status": "It's A Go!",
+   "updated": 1797285448,
    "url": "https://statusfy.com/8175005156/13"
   },
-  "state": "closed",
-  "note": "City line for practices on all sports fields at this park. All practices have been cancelled due to weather",
+  "state": "open",
+  "note": "City line for practices on all sports fields at this park. Practices are a go but there may be some muddy and wet spots. Please be careful",
   "baseNote": "City line for practices on all sports fields at this park."
  },
  "william-blair-park-dallas": {
