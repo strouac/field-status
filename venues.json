@@ -246,11 +246,11 @@
   "name": "Bruton Soccer Fields",
   "primary": {
    "label": "City of Mesquite",
-   "status": "All fields open",
-   "updated": 1797286098,
+   "status": "All fields closed",
+   "updated": 1797366639,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
-  "state": "open"
+  "state": "closed"
  },
  "buckner-park-dallas": {
   "address": "Buckner Park, Dallas, TX",
@@ -460,13 +460,12 @@
   "name": "Eastfield Soccer Complex",
   "primary": {
    "label": "City of Mesquite",
-   "status": "2 of 24 fields open",
-   "updated": 1797286098,
+   "status": "All fields closed",
+   "updated": 1797366639,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
-  "state": "partial",
-  "address": "Eastfield Soccer Complex, Mesquite, TX",
-  "note": "Open: field 1, field 5."
+  "state": "closed",
+  "address": "Eastfield Soccer Complex, Mesquite, TX"
  },
  "eastglen": {
   "city": "Mesquite",
@@ -475,7 +474,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797286098,
+   "updated": 1797366639,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -913,7 +912,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797274046,
+   "updated": 1797360371,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1296,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797274041,
+    "updated": 1797360362,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,11 +1349,11 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797274080,
+   "updated": 1797360409,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
-  "note": "Multi-sport practice fields. All fields scheduled for today are playable.",
+  "note": "Multi-sport practice fields. Areas are playable.",
   "baseNote": "Multi-sport practice fields."
  },
  "rowlett-community-park": {
@@ -1763,7 +1762,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797274036,
+    "updated": 1797360356,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
