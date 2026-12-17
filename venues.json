@@ -21,7 +21,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -48,7 +48,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -79,7 +79,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -107,7 +107,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -138,7 +138,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -194,7 +194,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797366639,
+   "updated": 1797454807,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -261,7 +261,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -289,7 +289,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -318,10 +318,11 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797282331,
+   "updated": 1797456338,
    "url": "https://statusfy.com/4692144255/7"
   },
-  "state": "closed"
+  "state": "closed",
+  "note": "All Fields are closed for maintenance."
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -376,7 +377,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -391,7 +392,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -418,7 +419,7 @@
    {
     "label": "City of Dallas",
     "status": "All fields are closed.",
-    "updated": 1796769345,
+    "updated": 1797458438,
     "url": "https://statusfy.com/2146146711/1"
    }
   ],
@@ -448,7 +449,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -461,7 +462,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797366639,
+   "updated": 1797454807,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -474,7 +475,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797366639,
+   "updated": 1797454807,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -488,7 +489,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -519,7 +520,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -562,7 +563,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -622,7 +623,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -637,7 +638,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -729,7 +730,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -759,7 +760,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -786,7 +787,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -853,7 +854,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -883,7 +884,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -898,7 +899,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -912,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797360371,
+   "updated": 1797446780,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -941,7 +942,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -972,7 +973,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -987,7 +988,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1026,7 +1027,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1041,7 +1042,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1193,7 +1194,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1271,7 +1272,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1296,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797360362,
+    "updated": 1797446774,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1349,11 +1350,11 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797360409,
+   "updated": 1797446827,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
-  "note": "Multi-sport practice fields. Areas are playable.",
+  "note": "Multi-sport practice fields. All fields scheduled for today are playable.",
   "baseNote": "Multi-sport practice fields."
  },
  "rowlett-community-park": {
@@ -1399,7 +1400,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1414,7 +1415,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1429,7 +1430,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1457,7 +1458,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1501,7 +1502,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1563,7 +1564,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1666,7 +1667,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1725,7 +1726,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1762,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797360356,
+    "updated": 1797446767,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
@@ -1818,7 +1819,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1848,7 +1849,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
@@ -1863,7 +1864,7 @@
   "primary": {
    "label": "City of Dallas",
    "status": "All fields are closed.",
-   "updated": 1796769345,
+   "updated": 1797458438,
    "url": "https://statusfy.com/2146146711/1"
   },
   "state": "closed",
