@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797454807,
+   "updated": 1797541896,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -462,7 +462,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797454807,
+   "updated": 1797541896,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -475,7 +475,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797454807,
+   "updated": 1797541896,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -913,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797446780,
+   "updated": 1797532699,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797446774,
+    "updated": 1797532693,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,7 +1350,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797446827,
+   "updated": 1797532768,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1763,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797446767,
+    "updated": 1797532683,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
