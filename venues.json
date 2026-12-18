@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797541896,
+   "updated": 1797626951,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -318,11 +318,11 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797456338,
+   "updated": 1797625917,
    "url": "https://statusfy.com/4692144255/7"
   },
   "state": "closed",
-  "note": "All Fields are closed for maintenance."
+  "note": "Celebration soccer is closed until spring season"
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -332,11 +332,11 @@
   "primary": {
    "label": "City of White Settlement",
    "status": "It's A Go!",
-   "updated": 1797262928,
+   "updated": 1797615820,
    "url": "https://statusfy.com/8178807868/4"
   },
   "state": "open",
-  "note": "All games and/or practices scheduled for 12.14.26 will be played as scheduled."
+  "note": "All games and/or practices scheduled for 12.18.26 will be played as scheduled."
  },
  "chisholm-trail-fw": {
   "address": "Chisholm Trail Park, Fort Worth, TX",
@@ -462,7 +462,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797541896,
+   "updated": 1797626951,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -475,7 +475,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797541896,
+   "updated": 1797626951,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -913,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797532699,
+   "updated": 1797619573,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797532693,
+    "updated": 1797619567,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,7 +1350,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797532768,
+   "updated": 1797619613,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1763,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797532683,
+    "updated": 1797619554,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
