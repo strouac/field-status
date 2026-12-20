@@ -318,7 +318,7 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797625917,
+   "updated": 1797770831,
    "url": "https://statusfy.com/4692144255/7"
   },
   "state": "closed",
@@ -913,7 +913,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797686349,
+   "updated": 1797775754,
    "url": "https://statusfy.com/9726952355/6"
   },
   "state": "open",
@@ -1297,7 +1297,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797686338,
+    "updated": 1797775747,
     "url": "https://statusfy.com/9726952355/5"
    }
   ]
@@ -1350,7 +1350,7 @@
   "primary": {
    "label": "City of Carrollton",
    "status": "Open",
-   "updated": 1797686445,
+   "updated": 1797775845,
    "url": "https://statusfy.com/9726952355/12"
   },
   "state": "open",
@@ -1763,7 +1763,7 @@
    {
     "label": "City of Carrollton",
     "status": "Open",
-    "updated": 1797686328,
+    "updated": 1797775735,
     "url": "https://statusfy.com/9726952355/4"
    }
   ]
