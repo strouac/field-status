@@ -93,7 +93,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1797280639,
+   "updated": 1797890077,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797626951,
+   "updated": 1797886840,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -275,7 +275,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1797280639,
+   "updated": 1797890077,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -318,11 +318,10 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797770831,
+   "updated": 1797886220,
    "url": "https://statusfy.com/4692144255/7"
   },
-  "state": "closed",
-  "note": "Celebration soccer is closed until spring season"
+  "state": "closed"
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -462,7 +461,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797626951,
+   "updated": 1797886840,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -475,7 +474,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797626951,
+   "updated": 1797886840,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -1653,7 +1652,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1797280639,
+   "updated": 1797890077,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
