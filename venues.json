@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797973230,
+   "updated": 1798055309,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -318,11 +318,10 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1797974043,
+   "updated": 1798048945,
    "url": "https://statusfy.com/4692144255/7"
   },
-  "state": "closed",
-  "note": "All fields are closed"
+  "state": "closed"
  },
  "central-park-ws": {
   "address": "Central Park, White Settlement, TX",
@@ -332,11 +331,11 @@
   "primary": {
    "label": "City of White Settlement",
    "status": "It's A Go!",
-   "updated": 1797615820,
+   "updated": 1798043107,
    "url": "https://statusfy.com/8178807868/4"
   },
   "state": "open",
-  "note": "All games and/or practices scheduled for 12.18.26 will be played as scheduled."
+  "note": "All games and/or practices scheduled for 12.23.26 will be played as scheduled."
  },
  "chisholm-trail-fw": {
   "address": "Chisholm Trail Park, Fort Worth, TX",
@@ -462,7 +461,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1797973230,
+   "updated": 1798055309,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -475,7 +474,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1797973230,
+   "updated": 1798055309,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
