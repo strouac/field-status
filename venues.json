@@ -93,7 +93,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1797974612,
+   "updated": 1798579940,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1798491611,
+   "updated": 1798578007,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -275,7 +275,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1797974612,
+   "updated": 1798579940,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
@@ -318,7 +318,7 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1798492295,
+   "updated": 1798571824,
    "url": "https://statusfy.com/4692144255/7"
   },
   "state": "closed"
@@ -331,11 +331,11 @@
   "primary": {
    "label": "City of White Settlement",
    "status": "It's A Go!",
-   "updated": 1798043107,
+   "updated": 1798559873,
    "url": "https://statusfy.com/8178807868/4"
   },
   "state": "open",
-  "note": "All games and/or practices scheduled for 12.23.26 will be played as scheduled."
+  "note": "All games and/or practices scheduled for 12.29.26 will be played as scheduled."
  },
  "chisholm-trail-fw": {
   "address": "Chisholm Trail Park, Fort Worth, TX",
@@ -461,7 +461,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1798491611,
+   "updated": 1798578007,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -474,7 +474,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1798491611,
+   "updated": 1798578007,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -1652,7 +1652,7 @@
   "primary": {
    "label": "City of The Colony",
    "status": "All fields open",
-   "updated": 1797974612,
+   "updated": 1798579940,
    "url": "https://statusfy.com/4692174064"
   },
   "state": "open"
