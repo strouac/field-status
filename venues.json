@@ -247,7 +247,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1798578007,
+   "updated": 1798663949,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
@@ -303,11 +303,11 @@
   "primary": {
    "label": "City of Plano",
    "status": "Open",
-   "updated": 1797006286,
+   "updated": 1798662959,
    "url": "https://statusfy.com/9722102936/14"
   },
   "state": "open",
-  "note": "City line for free play on the synthetic fields. Community Free Play at Carpenter Park Synthetic Fields A-D is open from 5pm to 9pm on Wednesdays for the current athletic season, weather permitting. Holiday Free Play at Carpenter Park Synthetic Fields A-D is open from 4pm-8pm on 12/21, 12/22, 12/28, 12/29.",
+  "note": "City line for free play on the synthetic fields. Community Free Play at Carpenter Park Synthetic Fields A-D is open from 5pm to 9pm on Wednesdays for the current athletic season, weather permitting. Holiday Free Play at Carpenter Park Synthetic Fields A-D is open from 4pm-8pm on 12/21, 12/22, 12/28, 12/29 and 5pm to 9pm on Dec 23 and 30.",
   "baseNote": "City line for free play on the synthetic fields."
  },
  "celebration-park": {
@@ -318,7 +318,7 @@
   "primary": {
    "label": "City of Allen",
    "status": "Closed",
-   "updated": 1798571824,
+   "updated": 1798652069,
    "url": "https://statusfy.com/4692144255/7"
   },
   "state": "closed"
@@ -461,7 +461,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "All fields closed",
-   "updated": 1798578007,
+   "updated": 1798663949,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed",
@@ -474,7 +474,7 @@
   "primary": {
    "label": "City of Mesquite",
    "status": "Closed",
-   "updated": 1798578007,
+   "updated": 1798663949,
    "url": "https://apps.cityofmesquite.com/pard/fields-app.php"
   },
   "state": "closed"
